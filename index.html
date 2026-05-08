@@ -1,0 +1,1622 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Revisão Interdisciplinar — 3º Ano 🌟</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka+One&display=swap" rel="stylesheet">
+<style>
+:root {
+  --pt:#E74C3C;--pt-light:#FDECEA;--pt-dark:#C0392B;
+  --mat:#3498DB;--mat-light:#EAF4FD;--mat-dark:#2176AE;
+  --cien:#27AE60;--cien-light:#E8F8EE;--cien-dark:#1E8449;
+  --geo:#F39C12;--geo-light:#FEF9E7;--geo-dark:#D68910;
+  --hist:#9B59B6;--hist-light:#F5EEF8;--hist-dark:#7D3C98;
+  --arte:#E91E8C;--arte-light:#FDE8F4;--arte-dark:#B5166D;
+  --bg:#F7F3EE;--card:#FFFFFF;--txt:#2C2C2C;--radius:20px;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--txt);min-height:100vh;}
+
+.header{background:linear-gradient(135deg,#1B2A4A 0%,#2E4A7A 100%);padding:24px 20px 18px;text-align:center;position:relative;overflow:hidden;}
+.header::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 20% 50%,rgba(184,150,12,0.15) 0%,transparent 60%),radial-gradient(ellipse at 80% 50%,rgba(184,150,12,0.1) 0%,transparent 60%);}
+.logo-row{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:8px;}
+.logo-badge{width:48px;height:48px;background:#B8960C;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;}
+.header h1{font-family:'Fredoka One';font-size:clamp(1.6rem,5vw,2.4rem);color:#fff;position:relative;}
+.header h2{font-size:clamp(0.85rem,2.5vw,1.05rem);color:#B8960C;font-weight:700;position:relative;margin-bottom:4px;}
+.header p{color:rgba(255,255,255,0.7);font-size:0.85rem;position:relative;}
+.stars-row{display:flex;justify-content:center;gap:6px;margin-top:10px;}
+.star{font-size:1.1rem;animation:starPop 0.5s ease both;}
+.star:nth-child(1){animation-delay:0.1s}.star:nth-child(2){animation-delay:0.2s}
+.star:nth-child(3){animation-delay:0.3s}.star:nth-child(4){animation-delay:0.4s}
+.star:nth-child(5){animation-delay:0.5s}
+@keyframes starPop{from{transform:scale(0) rotate(-30deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+.progress-bar-outer{background:#fff;border-radius:50px;height:12px;margin:12px auto 0;max-width:400px;border:2px solid #B8960C;overflow:hidden;}
+.progress-bar-inner{height:100%;background:linear-gradient(90deg,#B8960C,#F1C40F);border-radius:50px;transition:width 0.5s ease;width:0%;}
+.progress-label{color:#B8960C;font-size:0.8rem;font-weight:700;margin-top:4px;text-align:center;}
+
+.nav{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;padding:14px 14px 10px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,0.06);}
+.tab-btn{padding:7px 14px;border-radius:50px;border:2.5px solid;background:transparent;font-family:'Nunito';font-size:0.8rem;font-weight:800;cursor:pointer;transition:all 0.2s;display:flex;align-items:center;gap:5px;}
+.tab-btn.active,.tab-btn:hover{color:#fff!important;transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,0.15);}
+.tab-home{border-color:#1B2A4A;color:#1B2A4A;}.tab-home.active,.tab-home:hover{background:#1B2A4A;}
+.tab-pt{border-color:var(--pt);color:var(--pt);}.tab-pt.active,.tab-pt:hover{background:var(--pt);}
+.tab-mat{border-color:var(--mat);color:var(--mat);}.tab-mat.active,.tab-mat:hover{background:var(--mat);}
+.tab-cien{border-color:var(--cien);color:var(--cien);}.tab-cien.active,.tab-cien:hover{background:var(--cien);}
+.tab-geo{border-color:var(--geo);color:var(--geo);}.tab-geo.active,.tab-geo:hover{background:var(--geo);}
+.tab-hist{border-color:var(--hist);color:var(--hist);}.tab-hist.active,.tab-hist:hover{background:var(--hist);}
+.tab-arte{border-color:var(--arte);color:var(--arte);}.tab-arte.active,.tab-arte:hover{background:var(--arte);}
+
+.section{display:none;padding:16px 14px 36px;max-width:900px;margin:0 auto;animation:fadeIn 0.3s ease;}
+.section.active{display:block;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+.card{background:var(--card);border-radius:var(--radius);padding:20px;margin-bottom:16px;box-shadow:0 3px 14px rgba(0,0,0,0.07);border-left:5px solid;}
+.card-title{font-family:'Fredoka One';font-size:1.15rem;margin-bottom:10px;display:flex;align-items:center;gap:8px;}
+.card p,.card li{font-size:0.88rem;line-height:1.7;margin-bottom:5px;}
+.card ul{padding-left:18px;margin-bottom:6px;}
+.card h4{font-size:0.92rem;font-weight:800;margin:10px 0 6px;}
+
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0;}
+.info-box{border-radius:12px;padding:12px 14px;border:2px solid;}
+.info-box p,.info-box li{font-size:0.82rem;}
+
+.illus-row{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0;justify-content:center;align-items:flex-end;}
+.illus-box{text-align:center;}
+.illus-label{font-size:0.75rem;font-weight:800;margin-top:5px;}
+
+.example-strip{background:#f8f8f8;border-radius:12px;padding:12px 14px;margin:10px 0;border-left:4px solid #ddd;}
+.example-strip .ex-word{font-family:'Fredoka One';font-size:1.1rem;}
+
+.tip{background:#FFF3CD;border:1.5px solid #F0C040;border-radius:10px;padding:9px 13px;margin:10px 0;font-size:0.82rem;display:flex;gap:8px;align-items:flex-start;}
+.important{background:#FDE8F4;border:1.5px solid #E91E8C;border-radius:10px;padding:9px 13px;margin:10px 0;font-size:0.82rem;display:flex;gap:8px;align-items:flex-start;}
+
+.vocab-box{background:linear-gradient(135deg,#1B2A4A,#2E4A7A);border-radius:14px;padding:13px 15px;margin-top:12px;color:#fff;}
+.vocab-box h4{font-family:'Fredoka One';color:#B8960C;font-size:1rem;margin-bottom:8px;display:flex;align-items:center;gap:6px;}
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:7px;}
+.vocab-chip{background:rgba(255,255,255,0.1);border:1px solid rgba(184,150,12,0.4);border-radius:8px;padding:6px 10px;font-size:0.78rem;text-align:center;}
+.vocab-chip .en{font-weight:800;color:#F1C40F;font-size:0.83rem;}
+.vocab-chip .pt{color:rgba(255,255,255,0.75);font-size:0.73rem;}
+
+.quiz-block{margin-top:4px;}
+.question-card{background:#fff;border-radius:14px;padding:15px;margin-bottom:12px;border:2px solid #eee;box-shadow:0 2px 8px rgba(0,0,0,0.05);}
+.q-text{font-weight:700;font-size:0.88rem;margin-bottom:10px;}
+.options{display:grid;gap:6px;}
+.opt-btn{padding:9px 14px;border-radius:10px;border:2px solid #ddd;background:#f9f9f9;font-family:'Nunito';font-size:0.83rem;font-weight:700;cursor:pointer;text-align:left;transition:all 0.2s;}
+.opt-btn:hover:not(:disabled){border-color:#aaa;background:#f0f0f0;transform:translateX(3px);}
+.opt-btn.correct{background:#D5F5E3;border-color:#27AE60;color:#1E8449;}
+.opt-btn.wrong{background:#FADBD8;border-color:#E74C3C;color:#C0392B;}
+.opt-btn:disabled{cursor:default;}
+.feedback{font-size:0.8rem;font-weight:700;margin-top:8px;padding:7px 10px;border-radius:8px;}
+.feedback.ok{background:#D5F5E3;color:#1E8449;}
+.feedback.nok{background:#FADBD8;color:#C0392B;}
+
+.exercise{background:#f9f9f9;border-radius:14px;padding:15px;margin-bottom:14px;border:2px dashed #ddd;}
+.exercise h4{font-weight:800;font-size:0.88rem;margin-bottom:8px;display:flex;align-items:center;gap:6px;}
+.input-exercise input{padding:8px 12px;border-radius:8px;border:2px solid #ddd;font-family:'Nunito';font-size:0.88rem;width:100%;margin-top:5px;outline:none;}
+.input-exercise input:focus{border-color:#3498DB;}
+.check-btn{padding:8px 20px;border-radius:50px;border:none;font-family:'Nunito';font-weight:800;font-size:0.83rem;cursor:pointer;margin-top:10px;transition:all 0.2s;display:inline-flex;align-items:center;gap:6px;}
+.check-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,0.15);}
+
+.sect-header{border-radius:var(--radius);padding:16px 20px;margin-bottom:16px;color:#fff;display:flex;align-items:center;gap:14px;}
+.sect-header .icon{font-size:2rem;}
+.sect-header h2{font-family:'Fredoka One';font-size:1.4rem;}
+.sect-header p{font-size:0.82rem;opacity:0.85;margin-top:3px;}
+
+.home-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:13px;margin-top:4px;}
+.home-card{border-radius:var(--radius);padding:18px;cursor:pointer;transition:all 0.25s;border:3px solid;position:relative;overflow:hidden;}
+.home-card:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(0,0,0,0.12);}
+.home-card h3{font-family:'Fredoka One';font-size:1.15rem;margin-bottom:4px;}
+.home-card p{font-size:0.78rem;opacity:0.8;line-height:1.4;}
+.home-card .emoji{font-size:1.8rem;margin-bottom:7px;display:block;}
+.home-card .topics-count{position:absolute;top:10px;right:10px;font-size:0.73rem;font-weight:800;padding:2px 8px;border-radius:50px;background:rgba(255,255,255,0.4);}
+
+.score-panel{position:fixed;bottom:18px;right:14px;background:#1B2A4A;border-radius:50px;padding:9px 17px;color:#fff;font-weight:800;font-size:0.83rem;box-shadow:0 4px 16px rgba(0,0,0,0.25);display:flex;align-items:center;gap:7px;z-index:100;border:2px solid #B8960C;}
+.score-val{color:#F1C40F;font-size:1rem;}
+
+.planet-row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0;}
+.planet-item{text-align:center;cursor:pointer;transition:transform 0.2s;}
+.planet-item:hover{transform:scale(1.12);}
+.planet-name{font-size:0.72rem;font-weight:700;margin-top:2px;}
+
+.match-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0;}
+.match-col{display:flex;flex-direction:column;gap:7px;}
+.match-item{padding:8px 12px;border-radius:10px;border:2px solid;font-size:0.82rem;font-weight:700;cursor:pointer;transition:all 0.2s;text-align:center;}
+.match-item:hover{filter:brightness(0.92);transform:scale(1.02);}
+.match-item.selected{box-shadow:0 0 0 3px #F1C40F inset;}
+.match-item.matched{opacity:0.55;cursor:default;}
+
+/* timeline */
+.timeline{position:relative;padding-left:28px;margin:10px 0;}
+.timeline::before{content:'';position:absolute;left:10px;top:4px;bottom:4px;width:3px;background:linear-gradient(180deg,#9B59B6,#D7BDE2);border-radius:3px;}
+.tl-item{position:relative;margin-bottom:14px;}
+.tl-item::before{content:'';position:absolute;left:-22px;top:6px;width:14px;height:14px;border-radius:50%;border:3px solid #9B59B6;background:#fff;}
+.tl-item strong{font-size:0.85rem;color:#7D3C98;}
+.tl-item p{font-size:0.82rem;color:#555;}
+
+/* step boxes */
+.steps{display:flex;flex-direction:column;gap:8px;margin:10px 0;}
+.step-box{display:flex;align-items:flex-start;gap:11px;background:#f9f9f9;border-radius:11px;padding:10px 13px;}
+.step-num{min-width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Fredoka One';font-size:0.9rem;color:#fff;flex-shrink:0;}
+.step-box p{font-size:0.84rem;line-height:1.55;}
+
+/* comparison table */
+.comp-table{width:100%;border-collapse:collapse;margin:10px 0;font-size:0.82rem;}
+.comp-table th{padding:8px 12px;font-weight:800;font-size:0.83rem;}
+.comp-table td{padding:7px 12px;border-top:1px solid #eee;}
+.comp-table tr:last-child td{border-bottom:none;}
+
+@media(max-width:500px){
+  .nav{gap:5px;}.tab-btn{padding:6px 9px;font-size:0.73rem;}
+  .home-grid{grid-template-columns:1fr 1fr;}
+  .two-col{grid-template-columns:1fr;}
+  .match-grid{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="logo-row">
+    <div class="logo-badge">✏️</div>
+    <div>
+      <h1>Revisão Interdisciplinar</h1>
+      <h2>Semana de Evidências de Aprendizagem · 3º Ano</h2>
+    </div>
+  </div>
+  <p>📅 Semana 11 a 15 de maio · Fundamental I · 8 anos</p>
+  <div class="stars-row">
+    <span class="star">⭐</span><span class="star">⭐</span><span class="star">⭐</span><span class="star">⭐</span><span class="star">⭐</span>
+  </div>
+  <div class="progress-bar-outer"><div class="progress-bar-inner" id="progressBar"></div></div>
+  <p class="progress-label" id="progressLabel">0 de 0 questões respondidas</p>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <button class="tab-btn tab-home active" onclick="showSection('home')">🏠 Início</button>
+  <button class="tab-btn tab-pt" onclick="showSection('pt')">📚 Português</button>
+  <button class="tab-btn tab-mat" onclick="showSection('mat')">🔢 Matemática</button>
+  <button class="tab-btn tab-cien" onclick="showSection('cien')">🔭 Ciências</button>
+  <button class="tab-btn tab-geo" onclick="showSection('geo')">🗺️ Geografia</button>
+  <button class="tab-btn tab-hist" onclick="showSection('hist')">🏛️ História</button>
+  <button class="tab-btn tab-arte" onclick="showSection('arte')">🎨 Arte</button>
+</nav>
+
+<!-- ============================================================ HOME -->
+<div id="home" class="section active">
+  <div style="text-align:center;margin-bottom:16px;">
+    <h2 style="font-family:'Fredoka One';font-size:1.4rem;color:#1B2A4A;">Olá, explorador(a)! 👋</h2>
+    <p style="color:#666;font-size:0.88rem;margin-top:4px;">Escolha uma matéria para revisar. Responda os quizzes e ganhe pontos! ⭐</p>
+  </div>
+  <div class="home-grid">
+    <div class="home-card" style="background:var(--pt-light);border-color:var(--pt);color:var(--pt-dark);" onclick="showSection('pt')">
+      <span class="emoji">📚</span><span class="topics-count">4 tópicos</span>
+      <h3>Português</h3><p>Sílabas, sílaba tônica, acentuação e relato de memórias</p>
+    </div>
+    <div class="home-card" style="background:var(--mat-light);border-color:var(--mat);color:var(--mat-dark);" onclick="showSection('mat')">
+      <span class="emoji">🔢</span><span class="topics-count">4 tópicos</span>
+      <h3>Matemática</h3><p>Adição, subtração, gráficos e figuras geométricas</p>
+    </div>
+    <div class="home-card" style="background:var(--cien-light);border-color:var(--cien);color:var(--cien-dark);" onclick="showSection('cien')">
+      <span class="emoji">🔭</span><span class="topics-count">4 tópicos</span>
+      <h3>Ciências</h3><p>Terra, representações, corpos celestes e Sistema Solar</p>
+    </div>
+    <div class="home-card" style="background:var(--geo-light);border-color:var(--geo);color:var(--geo-dark);" onclick="showSection('geo')">
+      <span class="emoji">🗺️</span><span class="topics-count">4 tópicos</span>
+      <h3>Geografia</h3><p>Campo e cidade, maquetes, povos tradicionais e cultura</p>
+    </div>
+    <div class="home-card" style="background:var(--hist-light);border-color:var(--hist);color:var(--hist-dark);" onclick="showSection('hist')">
+      <span class="emoji">🏛️</span><span class="topics-count">3 tópicos</span>
+      <h3>História</h3><p>Câmara Municipal, município e desafios sociais</p>
+    </div>
+    <div class="home-card" style="background:var(--arte-light);border-color:var(--arte);color:var(--arte-dark);" onclick="showSection('arte')">
+      <span class="emoji">🎨</span><span class="topics-count">3 tópicos</span>
+      <h3>Arte</h3><p>Leonardo da Vinci, futebol e linguagens artísticas</p>
+    </div>
+  </div>
+  <div style="background:#1B2A4A;border-radius:var(--radius);padding:16px;margin-top:14px;text-align:center;color:#fff;">
+    <p style="font-family:'Fredoka One';font-size:1.05rem;color:#B8960C;margin-bottom:5px;">🇬🇧 English Corner</p>
+    <p style="font-size:0.83rem;opacity:0.85;">In each subject you'll find English vocabulary words related to the topic. Learning is more fun in two languages!</p>
+  </div>
+</div>
+
+<!-- ============================================================ PORTUGUÊS -->
+<div id="pt" class="section">
+  <div class="sect-header" style="background:linear-gradient(135deg,var(--pt-dark),var(--pt));">
+    <span class="icon">📚</span>
+    <div><h2>Português</h2><p>Sílabas, sílaba tônica, acentuação e relato de memórias</p></div>
+  </div>
+
+  <!-- DIVISÃO SILÁBICA -->
+  <div class="card" style="border-color:var(--pt);">
+    <div class="card-title" style="color:var(--pt);">✂️ 1. Divisão Silábica</div>
+    <p><strong>Sílaba</strong> é cada pedacinho de som que fazemos ao pronunciar uma palavra. Para descobrir as sílabas, basta <strong>bater palmas</strong> enquanto fala a palavra — cada palma é uma sílaba!</p>
+    <p style="margin-top:6px;">Veja como funciona: fale a palavra <em>borboleta</em> em voz alta e bata palmas. Você vai bater <strong>4 palmas</strong>: <em>bor</em> — <em>bo</em> — <em>le</em> — <em>ta</em>.</p>
+
+    <div class="illus-row">
+      <!-- bor-bo-le-ta illustration -->
+      <svg width="260" height="100" viewBox="0 0 260 100" style="background:#FDECEA;border-radius:14px;">
+        <text x="130" y="22" text-anchor="middle" font-family="Fredoka One" font-size="13" fill="#C0392B">bor · bo · le · ta</text>
+        <rect x="10" y="30" width="55" height="36" rx="8" fill="#E74C3C" opacity="0.15"/>
+        <rect x="73" y="30" width="45" height="36" rx="8" fill="#E74C3C" opacity="0.15"/>
+        <rect x="126" y="30" width="45" height="36" rx="8" fill="#E74C3C" opacity="0.15"/>
+        <rect x="179" y="30" width="45" height="36" rx="8" fill="#E74C3C" opacity="0.15"/>
+        <text x="37" y="52" text-anchor="middle" font-family="Fredoka One" font-size="16" fill="#E74C3C">bor</text>
+        <text x="95" y="52" text-anchor="middle" font-family="Fredoka One" font-size="16" fill="#E74C3C">bo</text>
+        <text x="148" y="52" text-anchor="middle" font-family="Fredoka One" font-size="16" fill="#E74C3C">le</text>
+        <text x="201" y="52" text-anchor="middle" font-family="Fredoka One" font-size="16" fill="#E74C3C">ta</text>
+        <text x="37" y="82" text-anchor="middle" font-family="Nunito" font-size="10" fill="#888">1ª</text>
+        <text x="95" y="82" text-anchor="middle" font-family="Nunito" font-size="10" fill="#888">2ª</text>
+        <text x="148" y="82" text-anchor="middle" font-family="Nunito" font-size="10" fill="#888">3ª</text>
+        <text x="201" y="82" text-anchor="middle" font-family="Nunito" font-size="10" fill="#888">4ª</text>
+        <text x="130" y="96" text-anchor="middle" font-family="Nunito" font-size="9" fill="#C0392B" font-weight="bold">= 4 sílabas = POLISSÍLABA</text>
+      </svg>
+    </div>
+
+    <h4 style="color:var(--pt);">📊 Classificação quanto ao número de sílabas:</h4>
+    <div class="illus-row">
+      <svg width="560" height="80" viewBox="0 0 560 80" style="background:#FDECEA;border-radius:14px;max-width:100%;">
+        <!-- mono -->
+        <rect x="10" y="10" width="115" height="60" rx="10" fill="#E74C3C" opacity="0.12"/>
+        <text x="67" y="32" text-anchor="middle" font-family="Fredoka One" font-size="11" fill="#C0392B">Monossílaba</text>
+        <text x="67" y="48" text-anchor="middle" font-family="Nunito" font-size="11" fill="#E74C3C" font-weight="bold">1 sílaba</text>
+        <text x="67" y="64" text-anchor="middle" font-family="Nunito" font-size="10" fill="#888">sol, pá, flor</text>
+        <!-- dis -->
+        <rect x="135" y="10" width="115" height="60" rx="10" fill="#E74C3C" opacity="0.18"/>
+        <text x="192" y="32" text-anchor="middle" font-family="Fredoka One" font-size="11" fill="#C0392B">Dissílaba</text>
+        <text x="192" y="48" text-anchor="middle" font-family="Nunito" font-size="11" fill="#E74C3C" font-weight="bold">2 sílabas</text>
+        <text x="192" y="64" text-anchor="middle" font-family="Nunito" font-size="10" fill="#888">ca·sa, me·sa</text>
+        <!-- tris -->
+        <rect x="260" y="10" width="115" height="60" rx="10" fill="#E74C3C" opacity="0.24"/>
+        <text x="317" y="32" text-anchor="middle" font-family="Fredoka One" font-size="11" fill="#C0392B">Trissílaba</text>
+        <text x="317" y="48" text-anchor="middle" font-family="Nunito" font-size="11" fill="#E74C3C" font-weight="bold">3 sílabas</text>
+        <text x="317" y="64" text-anchor="middle" font-family="Nunito" font-size="10" fill="#888">ca·ne·ta</text>
+        <!-- poli -->
+        <rect x="385" y="10" width="160" height="60" rx="10" fill="#E74C3C" opacity="0.3"/>
+        <text x="465" y="32" text-anchor="middle" font-family="Fredoka One" font-size="11" fill="#C0392B">Polissílaba</text>
+        <text x="465" y="48" text-anchor="middle" font-family="Nunito" font-size="11" fill="#E74C3C" font-weight="bold">4 ou + sílabas</text>
+        <text x="465" y="64" text-anchor="middle" font-family="Nunito" font-size="10" fill="#888">bi·blio·te·ca</text>
+      </svg>
+    </div>
+
+    <h4 style="color:var(--pt);">✏️ Mais exemplos de divisão:</h4>
+    <div class="steps">
+      <div class="step-box"><div class="step-num" style="background:#E74C3C;">1</div><p><span class="ex-word" style="color:#E74C3C;">es · co · la</span> — 3 sílabas → <strong>trissílaba</strong>. Forma: es (começa com vogal), co (consoante+vogal), la (consoante+vogal).</p></div>
+      <div class="step-box"><div class="step-num" style="background:#E74C3C;">2</div><p><span class="ex-word" style="color:#E74C3C;">cho · co · la · te</span> — 4 sílabas → <strong>polissílaba</strong>. Nunca separamos o dígrafo CH!</p></div>
+      <div class="step-box"><div class="step-num" style="background:#E74C3C;">3</div><p><span class="ex-word" style="color:#E74C3C;">pão</span> — 1 sílaba → <strong>monossílaba</strong>. Ditongo ão fica junto!</p></div>
+      <div class="step-box"><div class="step-num" style="background:#E74C3C;">4</div><p><span class="ex-word" style="color:#E74C3C;">a · mi · go</span> — 3 sílabas → <strong>trissílaba</strong>. Quando a sílaba começa com vogal, ela fica sozinha.</p></div>
+    </div>
+
+    <div class="tip">💡 <span><strong>Regra do dígrafo:</strong> NH, LH, CH, SS, RR nunca se separam! Ex: ca·rro, a·cha·do, ba·nho.</span></div>
+
+    <div class="vocab-box">
+      <h4>🇬🇧 English — Syllables</h4>
+      <div class="vocab-grid">
+        <div class="vocab-chip"><div class="en">syllable</div><div class="pt">sílaba</div></div>
+        <div class="vocab-chip"><div class="en">word</div><div class="pt">palavra</div></div>
+        <div class="vocab-chip"><div class="en">clap</div><div class="pt">bater palma</div></div>
+        <div class="vocab-chip"><div class="en">sound</div><div class="pt">som</div></div>
+        <div class="vocab-chip"><div class="en">divide</div><div class="pt">dividir</div></div>
+        <div class="vocab-chip"><div class="en">letter</div><div class="pt">letra</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SÍLABA TÔNICA -->
+  <div class="card" style="border-color:var(--pt);">
+    <div class="card-title" style="color:var(--pt);">🔊 2. Sílaba Tônica e Classificação das Palavras</div>
+    <p>A <strong>sílaba tônica</strong> é aquela que pronunciamos com mais força, mais "destaque" de voz. Todas as palavras têm uma sílaba tônica!</p>
+    <p style="margin-top:6px;">Para descobrir: fale a palavra em voz alta e perceba qual sílaba você fala mais <em>forte</em>. Tente exagerar — vai ficar mais fácil!</p>
+
+    <div class="illus-row">
+      <svg width="320" height="110" viewBox="0 0 320 110" style="background:#FDECEA;border-radius:14px;">
+        <!-- OXÍTONA -->
+        <rect x="8" y="8" width="94" height="92" rx="10" fill="#FDECEA" stroke="#E74C3C" stroke-width="2"/>
+        <text x="55" y="28" text-anchor="middle" font-family="Fredoka One" font-size="11" fill="#C0392B">Oxítona</text>
+        <text x="55" y="48" text-anchor="middle" font-family="Nunito" font-size="10" fill="#555">tônica na</text>
+        <text x="55" y="62" text-anchor="middle" font-family="Nunito" font-size="10" fill="#555">ÚLTIMA sílaba</text>
+        <text x="55" y="80" text-anchor="middle" font-family="Fredoka One" font-size="12" fill="#E74C3C">ca·FÉ</text>
+        <text x="55" y="95" text-anchor="middle" font-family="Nunito" font-size="9" fill="#888">ma·rá, ci·dá</text>
+        <!-- PAROXÍTONA -->
+        <rect x="113" y="8" width="94" height="92" rx="10" fill="#FDECEA" stroke="#E74C3C" stroke-width="2"/>
+        <text x="160" y="28" text-anchor="middle" font-family="Fredoka One" font-size="10" fill="#C0392B">Paroxítona</text>
+        <text x="160" y="44" text-anchor="middle" font-family="Nunito" font-size="10" fill="#555">tônica na</text>
+        <text x="160" y="58" text-anchor="middle" font-family="Nunito" font-size="9" fill="#555">PENÚLTIMA sílaba</text>
+        <text x="160" y="78" text-anchor="middle" font-family="Fredoka One" font-size="12" fill="#E74C3C">CA·sa</text>
+        <text x="160" y="93" text-anchor="middle" font-family="Nunito" font-size="9" fill="#888">ME·sa, LI·vro</text>
+        <!-- PROPAROXÍTONA -->
+        <rect x="218" y="8" width="94" height="92" rx="10" fill="#FDECEA" stroke="#E74C3C" stroke-width="2"/>
+        <text x="265" y="24" text-anchor="middle" font-family="Fredoka One" font-size="9.5" fill="#C0392B">Proparoxítona</text>
+        <text x="265" y="40" text-anchor="middle" font-family="Nunito" font-size="10" fill="#555">tônica na</text>
+        <text x="265" y="54" text-anchor="middle" font-family="Nunito" font-size="8.5" fill="#555">ANTEPENÚLTIMA</text>
+        <text x="265" y="68" text-anchor="middle" font-family="Nunito" font-size="9" fill="#555">sílaba</text>
+        <text x="265" y="84" text-anchor="middle" font-family="Fredoka One" font-size="12" fill="#E74C3C">ÁR·vo·re</text>
+        <text x="265" y="97" text-anchor="middle" font-family="Nunito" font-size="9" fill="#888">MÁ·gi·co</text>
+      </svg>
+    </div>
+
+    <h4 style="color:var(--pt);">📌 Mais exemplos por categoria:</h4>
+    <div class="two-col">
+      <div class="info-box" style="background:var(--pt-light);border-color:var(--pt);">
+        <p style="font-weight:800;color:var(--pt-dark);margin-bottom:5px;">🟥 Oxítonas (última sílaba forte)</p>
+        <p>ca·<strong>FÉ</strong> · so·<strong>FÁ</strong> · ca·<strong>PIR</strong>...</p>
+        <p>a·<strong>VÓ</strong> · a·<strong>TOR</strong> · ra·<strong>PIZ</strong></p>
+        <p>ja·ca·<strong>RÉ</strong> · na·ri·<strong>GAL</strong></p>
+      </div>
+      <div class="info-box" style="background:var(--pt-light);border-color:var(--pt);">
+        <p style="font-weight:800;color:var(--pt-dark);margin-bottom:5px;">🟧 Paroxítonas (penúltima forte)</p>
+        <p><strong>CA</strong>·sa · <strong>ME</strong>·sa · <strong>LI</strong>·vro</p>
+        <p><strong>ÁR</strong>·vo·re... espera, essa tem 3 sílabas! É proparoxítona!</p>
+        <p><strong>CA</strong>·ne·la · <strong>MÚ</strong>·si·co</p>
+      </div>
+    </div>
+    <div class="info-box" style="background:var(--pt-light);border-color:var(--pt);margin-top:8px;">
+      <p style="font-weight:800;color:var(--pt-dark);margin-bottom:5px;">🟥 Proparoxítonas (antepenúltima forte)</p>
+      <p><strong>Â</strong>·ni·ma · <strong>MÁ</strong>·gi·co · <strong>LÂM</strong>·pa·da · <strong>TÉC</strong>·ni·co</p>
+      <p><strong>PÁ</strong>·ja·ro · <strong>HIS</strong>·tó·ri·a · <strong>FÍ</strong>·si·ca</p>
+    </div>
+
+    <div class="important">📢 <span><strong>Regra de ouro:</strong> TODA palavra proparoxítona tem acento gráfico obrigatório! Nunca esqueça isso na prova!</span></div>
+
+    <div class="vocab-box">
+      <h4>🇬🇧 English — Stress & Accent</h4>
+      <div class="vocab-grid">
+        <div class="vocab-chip"><div class="en">stress</div><div class="pt">acento tônico</div></div>
+        <div class="vocab-chip"><div class="en">accent</div><div class="pt">acento gráfico</div></div>
+        <div class="vocab-chip"><div class="en">strong</div><div class="pt">forte</div></div>
+        <div class="vocab-chip"><div class="en">last</div><div class="pt">última</div></div>
+        <div class="vocab-chip"><div class="en">middle</div><div class="pt">do meio</div></div>
+        <div class="vocab-chip"><div class="en">first</div><div class="pt">primeira</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACENTUAÇÃO -->
+  <div class="card" style="border-color:var(--pt);">
+    <div class="card-title" style="color:var(--pt);">✍️ 3. Acentuação Gráfica</div>
+    <p>O acento gráfico é o sinal que colocamos em cima das letras para indicar onde está a sílaba tônica ou como pronunciar a vogal.</p>
+
+    <div class="illus-row">
+      <svg width="320" height="90" viewBox="0 0 320 90" style="background:#FDECEA;border-radius:14px;">
+        <!-- acento agudo -->
+        <rect x="8" y="8" width="90" height="72" rx="10" fill="#fff" stroke="#E74C3C" stroke-width="1.5"/>
+        <text x="53" y="30" text-anchor="middle" font-family="Fredoka One" font-size="13" fill="#E74C3C">Agudo ´</text>
+        <text x="53" y="50" text-anchor="middle" font-family="Nunito" font-size="11" fill="#333" font-weight="bold">é, á, í, ó, ú</text>
+        <text x="53" y="68" text-anchor="middle" font-family="Nunito" font-size="9" fill="#888">café, pá</text>
+        <!-- circunflexo -->
+        <rect x="108" y="8" width="100" height="72" rx="10" fill="#fff" stroke="#E74C3C" stroke-width="1.5"/>
+        <text x="158" y="26" text-anchor="middle" font-family="Fredoka One" font-size="11" fill="#E74C3C">Circunflexo ^</text>
+        <text x="158" y="46" text-anchor="middle" font-family="Nunito" font-size="11" fill="#333" font-weight="bold">ê, â, ô</text>
+        <text x="158" y="62" text-anchor="middle" font-family="Nunito" font-size="9" fill="#888">lâmpada, ônibus</text>
+        <text x="158" y="76" text-anchor="middle" font-family="Nunito" font-size="9" fill="#888">âncora</text>
+        <!-- til -->
+        <rect x="218" y="8" width="94" height="72" rx="10" fill="#fff" stroke="#E74C3C" stroke-width="1.5"/>
+        <text x="265" y="30" text-anchor="middle" font-family="Fredoka One" font-size="13" fill="#E74C3C">Til ~</text>
+        <text x="265" y="50" text-anchor="middle" font-family="Nunito" font-size="11" fill="#333" font-weight="bold">ã, õ</text>
+        <text x="265" y="68" text-anchor="middle" font-family="Nunito" font-size="9" fill="#888">pão, limão, irmã</text>
+      </svg>
+    </div>
+
+    <h4 style="color:var(--pt);">Quais palavras têm acento gráfico?</h4>
+    <div class="steps">
+      <div class="step-box"><div class="step-num" style="background:#E74C3C;">📍</div><p><strong>Proparoxítonas:</strong> SEMPRE têm acento. Ex: lâmpada, ônibus, pássaro, música.</p></div>
+      <div class="step-box"><div class="step-num" style="background:#E74C3C;">📍</div><p><strong>Oxítonas:</strong> têm acento quando terminam em A, E, O, EM, ENS. Ex: café, cipó, também.</p></div>
+      <div class="step-box"><div class="step-num" style="background:#E74C3C;">📍</div><p><strong>Monossílabas tônicas:</strong> algumas são acentuadas. Ex: pá, pé, pó, fé, vê.</p></div>
+    </div>
+
+    <div class="tip">💡 <span>Dica para a prova: se você ver uma palavra com mais de 3 sílabas e a sílaba forte for a 3ª a partir do final — coloque o acento!</span></div>
+  </div>
+
+  <!-- RELATO DE MEMÓRIAS -->
+  <div class="card" style="border-color:var(--pt);">
+    <div class="card-title" style="color:var(--pt);">📖 4. Relato de Memórias</div>
+    <p>O <strong>relato de memórias</strong> é um texto em que a pessoa conta algo que <em>realmente aconteceu</em> com ela, que ela viveu e guarda na lembrança. É diferente de uma história inventada!</p>
+
+    <h4 style="color:var(--pt);">🔎 Características principais:</h4>
+    <div class="steps">
+      <div class="step-box"><div class="step-num" style="background:#E74C3C;">1</div><p><strong>1ª pessoa:</strong> usa "eu", "minha", "meu", "nós". Quem escreve é quem viveu. Ex: "Eu lembro quando fui ao circo..."</p></div>
+      <div class="step-box"><div class="step-num" style="background:#E74C3C;">2</div><p><strong>Verbos no passado:</strong> ações que já aconteceram. Ex: "fui", "vi", "senti", "brinquei", "comi".</p></div>
+      <div class="step-box"><div class="step-num" style="background:#E74C3C;">3</div><p><strong>Detalhes sensoriais:</strong> conta como era o cheiro, o sabor, o som, a cor do lugar ou momento.</p></div>
+      <div class="step-box"><div class="step-num" style="background:#E74C3C;">4</div><p><strong>Sentimentos:</strong> diz como a pessoa se sentiu — alegre, surpresa, com medo, saudade...</p></div>
+      <div class="step-box"><div class="step-num" style="background:#E74C3C;">5</div><p><strong>Tempo e lugar:</strong> costuma mencionar quando e onde aconteceu. Ex: "Era um domingo de manhã, na casa da minha avó..."</p></div>
+    </div>
+
+    <div class="example-strip" style="border-color:var(--pt);">
+      <p style="font-weight:800;color:var(--pt);font-size:0.85rem;margin-bottom:6px;">📝 Exemplo de trecho de relato de memórias:</p>
+      <p style="font-size:0.83rem;font-style:italic;color:#444;">"<strong>Eu</strong> tinha seis anos quando <strong>fui</strong> à praia pela primeira vez. <strong>Lembro</strong> do cheiro de sal no ar e da areia quentinha nos meus pés. <strong>Fiquei</strong> com medo das ondas, mas meu pai me deu a mão e entramos juntos. <strong>Foi</strong> o melhor dia da minha vida!"</p>
+      <p style="font-size:0.78rem;color:#888;margin-top:6px;">Observe: 1ª pessoa (eu), verbos no passado (fui, lembro, fiquei, foi), sentimentos (medo, melhor dia), detalhes sensoriais (cheiro, areia quentinha).</p>
+    </div>
+
+    <div class="two-col">
+      <div class="info-box" style="background:var(--pt-light);border-color:var(--pt);">
+        <p style="font-weight:800;color:var(--pt-dark);margin-bottom:5px;">✅ É relato de memórias</p>
+        <ul>
+          <li>Fatos reais vividos por quem escreveu</li>
+          <li>1ª pessoa (eu/nós)</li>
+          <li>Verbos no passado</li>
+          <li>Sentimentos do autor</li>
+        </ul>
+      </div>
+      <div class="info-box" style="background:#f5f5f5;border-color:#ccc;">
+        <p style="font-weight:800;color:#555;margin-bottom:5px;">❌ Não é relato de memórias</p>
+        <ul>
+          <li>Histórias inventadas</li>
+          <li>3ª pessoa (ele, ela)</li>
+          <li>Personagens fictícios</li>
+          <li>Sem sentimentos pessoais</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="vocab-box">
+      <h4>🇬🇧 English — Memory &amp; Narrative</h4>
+      <div class="vocab-grid">
+        <div class="vocab-chip"><div class="en">memory</div><div class="pt">memória</div></div>
+        <div class="vocab-chip"><div class="en">remember</div><div class="pt">lembrar</div></div>
+        <div class="vocab-chip"><div class="en">past</div><div class="pt">passado</div></div>
+        <div class="vocab-chip"><div class="en">feeling</div><div class="pt">sentimento</div></div>
+        <div class="vocab-chip"><div class="en">true story</div><div class="pt">história real</div></div>
+        <div class="vocab-chip"><div class="en">personal</div><div class="pt">pessoal</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXERCÍCIO -->
+  <div class="exercise">
+    <h4 style="color:var(--pt)">✏️ Exercício: Divida as sílabas!</h4>
+    <p style="font-size:0.82rem;margin-bottom:10px;">Use o ponto · entre as sílabas (ex: ca·sa):</p>
+    <div id="silExercise"></div>
+  </div>
+
+  <!-- QUIZ PT -->
+  <div class="card" style="border-color:var(--pt);">
+    <div class="card-title" style="color:var(--pt);">🧠 Quiz — Português</div>
+    <div class="quiz-block" id="quiz-pt"></div>
+  </div>
+</div>
+
+<!-- ============================================================ MATEMÁTICA -->
+<div id="mat" class="section">
+  <div class="sect-header" style="background:linear-gradient(135deg,var(--mat-dark),var(--mat));">
+    <span class="icon">🔢</span>
+    <div><h2>Matemática</h2><p>Adição, subtração, gráficos e figuras geométricas</p></div>
+  </div>
+
+  <!-- ADIÇÃO E SUBTRAÇÃO -->
+  <div class="card" style="border-color:var(--mat);">
+    <div class="card-title" style="color:var(--mat);">➕➖ 1. Adição e Subtração com até 3 algarismos</div>
+    <p>Quando fazemos contas com números de 2 ou 3 algarismos, usamos o método da <strong>conta armada</strong>, separando as colunas de <strong>unidade, dezena e centena</strong>.</p>
+
+    <h4 style="color:var(--mat);">📐 As colunas de valor posicional:</h4>
+    <div class="illus-row">
+      <svg width="280" height="80" viewBox="0 0 280 80" style="background:#EAF4FD;border-radius:14px;">
+        <rect x="10" y="10" width="80" height="58" rx="8" fill="#D6EAF8" stroke="#3498DB" stroke-width="2"/>
+        <rect x="100" y="10" width="80" height="58" rx="8" fill="#A9CCE3" stroke="#3498DB" stroke-width="2"/>
+        <rect x="190" y="10" width="80" height="58" rx="8" fill="#5DADE2" stroke="#3498DB" stroke-width="2"/>
+        <text x="50" y="35" text-anchor="middle" font-family="Fredoka One" font-size="13" fill="#2176AE">C</text>
+        <text x="50" y="52" text-anchor="middle" font-family="Nunito" font-size="9" fill="#2176AE" font-weight="bold">Centena</text>
+        <text x="50" y="62" text-anchor="middle" font-family="Nunito" font-size="9" fill="#2176AE">100s</text>
+        <text x="140" y="35" text-anchor="middle" font-family="Fredoka One" font-size="13" fill="#2176AE">D</text>
+        <text x="140" y="52" text-anchor="middle" font-family="Nunito" font-size="9" fill="#2176AE" font-weight="bold">Dezena</text>
+        <text x="140" y="62" text-anchor="middle" font-family="Nunito" font-size="9" fill="#2176AE">10s</text>
+        <text x="230" y="35" text-anchor="middle" font-family="Fredoka One" font-size="13" fill="#fff">U</text>
+        <text x="230" y="52" text-anchor="middle" font-family="Nunito" font-size="9" fill="#fff" font-weight="bold">Unidade</text>
+        <text x="230" y="62" text-anchor="middle" font-family="Nunito" font-size="9" fill="#fff">1s</text>
+      </svg>
+    </div>
+
+    <h4 style="color:var(--mat);">🔄 Adição COM reagrupamento (passo a passo):</h4>
+    <div class="steps">
+      <div class="step-box"><div class="step-num" style="background:#3498DB;">1</div><p>Some primeiro a coluna das <strong>unidades</strong>. Ex: 7 + 5 = 12. Como é maior que 9, escrevemos o 2 e "carregamos" o 1 para a dezena.</p></div>
+      <div class="step-box"><div class="step-num" style="background:#3498DB;">2</div><p>Some a coluna das <strong>dezenas</strong> mais o 1 que foi carregado. Ex: 4 + 8 + 1 = 13. Escreve 3, carrega 1 para a centena.</p></div>
+      <div class="step-box"><div class="step-num" style="background:#3498DB;">3</div><p>Some a coluna das <strong>centenas</strong> mais o 1 carregado. Ex: 1 + 2 + 1 = 4. Resultado: 432!</p></div>
+    </div>
+
+    <div class="illus-row">
+      <!-- addition example with carrying -->
+      <svg width="190" height="140" viewBox="0 0 190 140" style="background:#EAF4FD;border-radius:12px;">
+        <text x="95" y="18" text-anchor="middle" font-family="Fredoka One" font-size="12" fill="#2176AE">247 + 185 = ?</text>
+        <!-- carry -->
+        <text x="55" y="38" text-anchor="middle" font-family="Nunito" font-size="9" fill="#E74C3C" font-weight="bold">1</text>
+        <text x="85" y="38" text-anchor="middle" font-family="Nunito" font-size="9" fill="#E74C3C" font-weight="bold">1</text>
+        <!-- numbers -->
+        <text x="120" y="58" text-anchor="end" font-family="Nunito" font-size="22" font-weight="bold" fill="#2C2C2C">247</text>
+        <text x="120" y="82" text-anchor="end" font-family="Nunito" font-size="22" font-weight="bold" fill="#2C2C2C">+185</text>
+        <line x1="20" y1="90" x2="130" y2="90" stroke="#3498DB" stroke-width="2"/>
+        <text x="120" y="115" text-anchor="end" font-family="Nunito" font-size="22" font-weight="bold" fill="#E74C3C">432</text>
+        <text x="95" y="132" text-anchor="middle" font-family="Nunito" font-size="9" fill="#27AE60" font-weight="bold">✅ 7+5=12 → escreve 2, carrega 1</text>
+      </svg>
+      <!-- subtraction borrowing -->
+      <svg width="190" height="140" viewBox="0 0 190 140" style="background:#EAF4FD;border-radius:12px;">
+        <text x="95" y="18" text-anchor="middle" font-family="Fredoka One" font-size="12" fill="#2176AE">302 − 148 = ?</text>
+        <text x="95" y="34" text-anchor="middle" font-family="Nunito" font-size="9" fill="#888">(emprestamos da dezena!)</text>
+        <text x="120" y="58" text-anchor="end" font-family="Nunito" font-size="22" font-weight="bold" fill="#2C2C2C">302</text>
+        <text x="120" y="82" text-anchor="end" font-family="Nunito" font-size="22" font-weight="bold" fill="#2C2C2C">−148</text>
+        <line x1="20" y1="90" x2="130" y2="90" stroke="#3498DB" stroke-width="2"/>
+        <text x="120" y="115" text-anchor="end" font-family="Nunito" font-size="22" font-weight="bold" fill="#E74C3C">154</text>
+        <text x="95" y="132" text-anchor="middle" font-family="Nunito" font-size="9" fill="#27AE60" font-weight="bold">✅ 302 − 148 = 154</text>
+      </svg>
+    </div>
+
+    <div class="tip">💡 <span><strong>Cálculo mental:</strong> Para somar 99, some 100 e subtraia 1. Para subtrair 98, subtraia 100 e some 2. Isso é "número de apoio"!</span></div>
+
+    <div class="vocab-box">
+      <h4>🇬🇧 English — Operations</h4>
+      <div class="vocab-grid">
+        <div class="vocab-chip"><div class="en">addition</div><div class="pt">adição</div></div>
+        <div class="vocab-chip"><div class="en">subtraction</div><div class="pt">subtração</div></div>
+        <div class="vocab-chip"><div class="en">carry</div><div class="pt">reagrupar</div></div>
+        <div class="vocab-chip"><div class="en">borrow</div><div class="pt">emprestar</div></div>
+        <div class="vocab-chip"><div class="en">hundreds</div><div class="pt">centenas</div></div>
+        <div class="vocab-chip"><div class="en">tens</div><div class="pt">dezenas</div></div>
+        <div class="vocab-chip"><div class="en">ones/units</div><div class="pt">unidades</div></div>
+        <div class="vocab-chip"><div class="en">result</div><div class="pt">resultado</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GRÁFICO DE BARRAS -->
+  <div class="card" style="border-color:var(--mat);">
+    <div class="card-title" style="color:var(--mat);">📊 2. Gráfico de Barras</div>
+    <p>O <strong>gráfico de barras</strong> é uma forma visual de organizar e comparar dados. Usamos retângulos (barras) para representar quantidades — quanto maior a barra, maior a quantidade!</p>
+
+    <h4 style="color:var(--mat);">🏗️ Partes do gráfico de barras:</h4>
+    <div class="illus-row">
+      <svg width="300" height="190" viewBox="0 0 300 190" style="background:#EAF4FD;border-radius:14px;">
+        <!-- title -->
+        <text x="150" y="18" text-anchor="middle" font-family="Fredoka One" font-size="11" fill="#2176AE">Animais preferidos da turma</text>
+        <!-- Y axis label -->
+        <text x="10" y="90" text-anchor="middle" font-family="Nunito" font-size="8" fill="#555" transform="rotate(-90,10,90)">Quantidade</text>
+        <!-- bars -->
+        <rect x="45" y="65" width="36" height="80" rx="4" fill="#E74C3C" opacity="0.85"/>
+        <rect x="95" y="45" width="36" height="100" rx="4" fill="#F39C12" opacity="0.85"/>
+        <rect x="145" y="90" width="36" height="55" rx="4" fill="#27AE60" opacity="0.85"/>
+        <rect x="195" y="55" width="36" height="90" rx="4" fill="#9B59B6" opacity="0.85"/>
+        <!-- axis lines -->
+        <line x1="38" y1="145" x2="265" y2="145" stroke="#2C2C2C" stroke-width="1.5"/>
+        <line x1="38" y1="20" x2="38" y2="145" stroke="#2C2C2C" stroke-width="1.5"/>
+        <!-- y values -->
+        <text x="34" y="145" text-anchor="end" font-family="Nunito" font-size="8" fill="#555">0</text>
+        <text x="34" y="115" text-anchor="end" font-family="Nunito" font-size="8" fill="#555">3</text>
+        <text x="34" y="85" text-anchor="end" font-family="Nunito" font-size="8" fill="#555">6</text>
+        <text x="34" y="55" text-anchor="end" font-family="Nunito" font-size="8" fill="#555">9</text>
+        <text x="34" y="28" text-anchor="end" font-family="Nunito" font-size="8" fill="#555">12</text>
+        <!-- x labels -->
+        <text x="63" y="160" text-anchor="middle" font-family="Nunito" font-size="8" fill="#555">Cão</text>
+        <text x="113" y="160" text-anchor="middle" font-family="Nunito" font-size="8" fill="#555">Gato</text>
+        <text x="163" y="160" text-anchor="middle" font-family="Nunito" font-size="8" fill="#555">Peixe</text>
+        <text x="213" y="160" text-anchor="middle" font-family="Nunito" font-size="8" fill="#555">Pássaro</text>
+        <!-- x axis label -->
+        <text x="150" y="178" text-anchor="middle" font-family="Nunito" font-size="8" fill="#555">Animais</text>
+        <!-- values on top -->
+        <text x="63" y="58" text-anchor="middle" font-family="Fredoka One" font-size="11" fill="#E74C3C">8</text>
+        <text x="113" y="38" text-anchor="middle" font-family="Fredoka One" font-size="11" fill="#F39C12">10</text>
+        <text x="163" y="83" text-anchor="middle" font-family="Fredoka One" font-size="11" fill="#27AE60">5</text>
+        <text x="213" y="48" text-anchor="middle" font-family="Fredoka One" font-size="11" fill="#9B59B6">9</text>
+        <!-- annotation arrows -->
+        <text x="268" y="28" font-family="Nunito" font-size="7" fill="#E74C3C" font-weight="bold">← Título</text>
+        <text x="268" y="160" font-family="Nunito" font-size="7" fill="#E74C3C" font-weight="bold">← Eixo X</text>
+      </svg>
+    </div>
+
+    <h4 style="color:var(--mat);">🔍 Como ler e construir um gráfico:</h4>
+    <div class="steps">
+      <div class="step-box"><div class="step-num" style="background:#3498DB;">1</div><p><strong>Título:</strong> sempre explica o que o gráfico mostra. Sem título, não sabemos do que se trata!</p></div>
+      <div class="step-box"><div class="step-num" style="background:#3498DB;">2</div><p><strong>Eixo X (horizontal):</strong> mostra as categorias — o que estamos comparando (animais, frutas, alunos...).</p></div>
+      <div class="step-box"><div class="step-num" style="background:#3498DB;">3</div><p><strong>Eixo Y (vertical):</strong> mostra os valores/quantidades. Os números vão de baixo para cima.</p></div>
+      <div class="step-box"><div class="step-num" style="background:#3498DB;">4</div><p><strong>Barras:</strong> cada barra representa uma categoria. Sua altura indica o valor. Barras iguais = quantidades iguais.</p></div>
+      <div class="step-box"><div class="step-num" style="background:#3498DB;">5</div><p><strong>Leitura:</strong> a barra mais alta tem o maior valor; a mais baixa tem o menor. Compare sempre olhando a escala!</p></div>
+    </div>
+
+    <div class="vocab-box">
+      <h4>🇬🇧 English — Graphs &amp; Data</h4>
+      <div class="vocab-grid">
+        <div class="vocab-chip"><div class="en">bar graph</div><div class="pt">gráfico de barras</div></div>
+        <div class="vocab-chip"><div class="en">axis</div><div class="pt">eixo</div></div>
+        <div class="vocab-chip"><div class="en">title</div><div class="pt">título</div></div>
+        <div class="vocab-chip"><div class="en">data</div><div class="pt">dados</div></div>
+        <div class="vocab-chip"><div class="en">most</div><div class="pt">mais / maior</div></div>
+        <div class="vocab-chip"><div class="en">least</div><div class="pt">menos / menor</div></div>
+        <div class="vocab-chip"><div class="en">compare</div><div class="pt">comparar</div></div>
+        <div class="vocab-chip"><div class="en">scale</div><div class="pt">escala</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FIGURAS GEOMÉTRICAS -->
+  <div class="card" style="border-color:var(--mat);">
+    <div class="card-title" style="color:var(--mat);">🧊 3. Figuras Geométricas Não Planas</div>
+    <p>Figuras <strong>não planas</strong> (também chamadas de sólidos geométricos) são objetos com <strong>três dimensões</strong>: comprimento, largura e altura. Diferente das figuras planas, elas têm "volume"!</p>
+    <p style="margin-top:5px;">Cada sólido tem <strong>faces</strong> (superfícies planas), <strong>arestas</strong> (onde duas faces se encontram) e <strong>vértices</strong> (cantos, onde as arestas se encontram).</p>
+
+    <div class="illus-row" id="geoShapes"></div>
+
+    <h4 style="color:var(--mat);">📋 Tabela de características:</h4>
+    <div style="overflow-x:auto;">
+      <table class="comp-table" style="border-radius:10px;overflow:hidden;">
+        <thead style="background:#3498DB;color:#fff;">
+          <tr><th>Figura</th><th>Faces</th><th>Arestas</th><th>Vértices</th><th>Objeto real</th></tr>
+        </thead>
+        <tbody>
+          <tr style="background:#EAF4FD"><td><strong>Cubo</strong></td><td>6 quadradas</td><td>12</td><td>8</td><td>Dado, caixa</td></tr>
+          <tr><td><strong>Bloco retangular</strong></td><td>6 retangulares</td><td>12</td><td>8</td><td>Tijolo, caixa de leite</td></tr>
+          <tr style="background:#EAF4FD"><td><strong>Pirâmide</strong></td><td>5 (base + 4 triângulos)</td><td>8</td><td>5</td><td>Pirâmide do Egito</td></tr>
+          <tr><td><strong>Cilindro</strong></td><td>3 (2 círculos + 1 lateral)</td><td>0</td><td>0</td><td>Lata, rolo</td></tr>
+          <tr style="background:#EAF4FD"><td><strong>Cone</strong></td><td>2 (círculo + lateral)</td><td>0</td><td>1</td><td>Casquinha de sorvete</td></tr>
+          <tr><td><strong>Esfera</strong></td><td>1 curva</td><td>0</td><td>0</td><td>Bola, laranja</td></tr>
+          <tr style="background:#EAF4FD"><td><strong>Prisma</strong></td><td>5 (2 triângulos + 3 retângulos)</td><td>9</td><td>6</td><td>Barraca, fatia de queijo</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tip">💡 <span>Cilindro, cone e esfera não têm <strong>arestas</strong> porque suas superfícies são curvas! Lembre-se disso na prova.</span></div>
+
+    <div class="vocab-box">
+      <h4>🇬🇧 English — 3D Shapes</h4>
+      <div class="vocab-grid">
+        <div class="vocab-chip"><div class="en">cube</div><div class="pt">cubo</div></div>
+        <div class="vocab-chip"><div class="en">sphere</div><div class="pt">esfera</div></div>
+        <div class="vocab-chip"><div class="en">cylinder</div><div class="pt">cilindro</div></div>
+        <div class="vocab-chip"><div class="en">cone</div><div class="pt">cone</div></div>
+        <div class="vocab-chip"><div class="en">pyramid</div><div class="pt">pirâmide</div></div>
+        <div class="vocab-chip"><div class="en">prism</div><div class="pt">prisma</div></div>
+        <div class="vocab-chip"><div class="en">face</div><div class="pt">face</div></div>
+        <div class="vocab-chip"><div class="en">edge</div><div class="pt">aresta</div></div>
+        <div class="vocab-chip"><div class="en">vertex</div><div class="pt">vértice</div></div>
+        <div class="vocab-chip"><div class="en">3D shape</div><div class="pt">sólido geométrico</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MATCH GAME -->
+  <div class="exercise">
+    <h4 style="color:var(--mat)">🎮 Jogo: Ligue a figura ao objeto!</h4>
+    <p style="font-size:0.82rem;margin-bottom:8px;">Clique numa figura e depois no objeto real que combina:</p>
+    <div class="match-grid" id="matchGame"></div>
+    <button class="check-btn" style="background:var(--mat);color:#fff;" onclick="checkMatch()">✅ Verificar</button>
+    <div id="matchFeedback" class="feedback" style="display:none;"></div>
+  </div>
+
+  <!-- QUIZ MAT -->
+  <div class="card" style="border-color:var(--mat);">
+    <div class="card-title" style="color:var(--mat);">🧠 Quiz — Matemática</div>
+    <div class="quiz-block" id="quiz-mat"></div>
+  </div>
+</div>
+
+<!-- ============================================================ CIÊNCIAS -->
+<div id="cien" class="section">
+  <div class="sect-header" style="background:linear-gradient(135deg,var(--cien-dark),var(--cien));">
+    <span class="icon">🔭</span>
+    <div><h2>Ciências</h2><p>Terra, representações, corpos celestes e Sistema Solar</p></div>
+  </div>
+
+  <!-- TERRA -->
+  <div class="card" style="border-color:var(--cien);">
+    <div class="card-title" style="color:var(--cien);">🌍 1. A Terra e suas características</div>
+    <p>A Terra é o nosso planeta — o único que conhecemos com vida! Ela é especial porque tem <strong>água líquida, atmosfera, temperatura adequada</strong> e condições que permitem a existência de seres vivos.</p>
+
+    <div class="illus-row">
+      <svg width="200" height="200" viewBox="0 0 200 200">
+        <defs>
+          <radialGradient id="earthG" cx="35%" cy="35%">
+            <stop offset="0%" stop-color="#5DADE2"/><stop offset="100%" stop-color="#1A5276"/>
+          </radialGradient>
+        </defs>
+        <circle cx="100" cy="100" r="75" fill="url(#earthG)"/>
+        <!-- continents -->
+        <ellipse cx="80" cy="65" rx="22" ry="28" fill="#27AE60" opacity="0.85" transform="rotate(-15,80,65)"/>
+        <ellipse cx="115" cy="90" rx="18" ry="24" fill="#27AE60" opacity="0.85" transform="rotate(20,115,90)"/>
+        <ellipse cx="85" cy="125" rx="20" ry="15" fill="#27AE60" opacity="0.85"/>
+        <ellipse cx="140" cy="65" rx="14" ry="10" fill="#27AE60" opacity="0.75"/>
+        <!-- polar caps -->
+        <ellipse cx="100" cy="27" rx="28" ry="10" fill="white" opacity="0.75"/>
+        <ellipse cx="100" cy="173" rx="28" ry="10" fill="white" opacity="0.75"/>
+        <!-- axis -->
+        <line x1="88" y1="8" x2="112" y2="192" stroke="white" stroke-width="1.5" stroke-dasharray="5,4" opacity="0.5"/>
+        <!-- orbit circle -->
+        <circle cx="100" cy="100" r="90" fill="none" stroke="#F1C40F" stroke-width="1" stroke-dasharray="6,4" opacity="0.4"/>
+        <!-- sun indicator -->
+        <circle cx="190" cy="30" r="14" fill="#F1C40F" opacity="0.6"/>
+        <text x="190" y="34" text-anchor="middle" font-family="Nunito" font-size="8" fill="#7D6608" font-weight="bold">Sol</text>
+      </svg>
+      <div style="max-width:220px;">
+        <div class="info-box" style="background:var(--cien-light);border-color:var(--cien);margin-bottom:8px;">
+          <p style="font-weight:800;color:var(--cien-dark);margin-bottom:5px;">🌏 Dados da Terra</p>
+          <ul style="font-size:0.8rem;">
+            <li>3º planeta do Sistema Solar</li>
+            <li>70% de água (oceanos)</li>
+            <li>Tem 1 satélite natural: a Lua</li>
+            <li>Diâmetro: ~12.700 km</li>
+            <li>Temperatura média: 15°C</li>
+            <li>Única com vida conhecida!</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <h4 style="color:var(--cien);">🌀 Movimentos da Terra:</h4>
+    <div class="two-col">
+      <div class="info-box" style="background:var(--cien-light);border-color:var(--cien);">
+        <p style="font-weight:800;color:var(--cien-dark);font-size:0.85rem;">🔄 Rotação</p>
+        <p>A Terra gira em torno de si mesma (em torno do seu próprio eixo).</p>
+        <p><strong>Duração:</strong> ~24 horas (1 dia)</p>
+        <p><strong>Causa:</strong> o dia e a noite — a parte voltada para o Sol recebe luz (dia) e a parte oposta fica escura (noite).</p>
+      </div>
+      <div class="info-box" style="background:var(--cien-light);border-color:var(--cien);">
+        <p style="font-weight:800;color:var(--cien-dark);font-size:0.85rem;">🔁 Translação</p>
+        <p>A Terra gira em torno do Sol, seguindo uma trajetória chamada órbita.</p>
+        <p><strong>Duração:</strong> ~365 dias (1 ano)</p>
+        <p><strong>Causa:</strong> as 4 estações do ano — verão, outono, inverno e primavera.</p>
+      </div>
+    </div>
+
+    <div class="vocab-box">
+      <h4>🇬🇧 English — Earth Science</h4>
+      <div class="vocab-grid">
+        <div class="vocab-chip"><div class="en">Earth</div><div class="pt">Terra</div></div>
+        <div class="vocab-chip"><div class="en">rotation</div><div class="pt">rotação</div></div>
+        <div class="vocab-chip"><div class="en">orbit / translation</div><div class="pt">translação</div></div>
+        <div class="vocab-chip"><div class="en">axis</div><div class="pt">eixo</div></div>
+        <div class="vocab-chip"><div class="en">seasons</div><div class="pt">estações</div></div>
+        <div class="vocab-chip"><div class="en">day and night</div><div class="pt">dia e noite</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- REPRESENTAÇÕES -->
+  <div class="card" style="border-color:var(--cien);">
+    <div class="card-title" style="color:var(--cien);">🗺️ 2. Formas de representar a Terra</div>
+    <p>Como a Terra é muito grande para observarmos toda de uma vez, criamos formas de representá-la em menor escala. Cada forma tem vantagens e limitações!</p>
+
+    <div class="illus-row">
+      <!-- globo -->
+      <div class="illus-box">
+        <svg width="120" height="140" viewBox="0 0 120 140" style="background:var(--cien-light);border-radius:12px;">
+          <defs><radialGradient id="gG" cx="35%" cy="35%"><stop offset="0%" stop-color="#5DADE2"/><stop offset="100%" stop-color="#1A5276"/></radialGradient></defs>
+          <!-- stand -->
+          <ellipse cx="60" cy="128" rx="28" ry="8" fill="#D68910" opacity="0.5"/>
+          <rect x="54" y="108" width="12" height="24" rx="4" fill="#D68910" opacity="0.6"/>
+          <circle cx="60" cy="65" r="45" fill="url(#gG)"/>
+          <ellipse cx="48" cy="45" rx="14" ry="18" fill="#27AE60" opacity="0.8" transform="rotate(-10,48,45)"/>
+          <ellipse cx="72" cy="70" rx="12" ry="15" fill="#27AE60" opacity="0.8"/>
+          <!-- latitude lines -->
+          <ellipse cx="60" cy="65" rx="45" ry="12" fill="none" stroke="white" stroke-width="0.8" opacity="0.3"/>
+          <ellipse cx="60" cy="45" rx="38" ry="8" fill="none" stroke="white" stroke-width="0.8" opacity="0.3"/>
+          <line x1="60" y1="20" x2="60" y2="110" stroke="white" stroke-width="0.8" stroke-dasharray="3,3" opacity="0.4"/>
+        </svg>
+        <div class="illus-label" style="color:var(--cien-dark)">🌐 Globo Terrestre</div>
+      </div>
+      <!-- mapa -->
+      <div class="illus-box">
+        <svg width="160" height="120" viewBox="0 0 160 120" style="background:var(--cien-light);border-radius:12px;">
+          <rect x="8" y="8" width="144" height="104" rx="8" fill="#A9CCE3" stroke="#2176AE" stroke-width="1.5"/>
+          <!-- continents simplified -->
+          <rect x="15" y="20" width="38" height="45" rx="5" fill="#27AE60" opacity="0.75"/>
+          <rect x="60" y="15" width="30" height="55" rx="5" fill="#27AE60" opacity="0.75"/>
+          <rect x="97" y="25" width="22" height="40" rx="5" fill="#27AE60" opacity="0.75"/>
+          <rect x="125" y="20" width="20" height="30" rx="5" fill="#27AE60" opacity="0.75"/>
+          <rect x="25" y="72" width="28" height="22" rx="5" fill="#27AE60" opacity="0.7"/>
+          <!-- grid -->
+          <line x1="8" y1="60" x2="152" y2="60" stroke="white" stroke-width="0.8" opacity="0.5"/>
+          <line x1="80" y1="8" x2="80" y2="112" stroke="white" stroke-width="0.8" opacity="0.5"/>
+          <text x="80" y="108" text-anchor="middle" font-family="Nunito" font-size="7" fill="#2176AE" font-weight="bold">Equador</text>
+        </svg>
+        <div class="illus-label" style="color:var(--cien-dark)">🗺️ Mapa Mundi (planisfério)</div>
+      </div>
+    </div>
+
+    <table class="comp-table" style="margin-top:8px;">
+      <thead style="background:var(--cien);color:#fff;">
+        <tr><th>Representação</th><th>Vantagens</th><th>Limitações</th></tr>
+      </thead>
+      <tbody>
+        <tr style="background:var(--cien-light)"><td><strong>Globo Terrestre</strong></td><td>Forma esférica fiel; mostra tamanhos corretos dos continentes</td><td>Difícil de transportar; não cabe em um caderno</td></tr>
+        <tr><td><strong>Mapa / Planisfério</strong></td><td>Plano, fácil de carregar; mostra todo o mundo de uma vez</td><td>Distorce tamanhos e formas (a Terra é redonda, o mapa é plano)</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- CORPOS CELESTES -->
+  <div class="card" style="border-color:var(--cien);">
+    <div class="card-title" style="color:var(--cien);">✨ 3. Corpos Celestes no Céu</div>
+    <p>Olhando para o céu à noite, podemos ver vários corpos celestes. Cada um tem características próprias!</p>
+
+    <div class="illus-row">
+      <svg width="310" height="120" viewBox="0 0 310 120" style="background:#0B1426;border-radius:14px;">
+        <!-- stars scattered -->
+        <circle cx="20" cy="15" r="1.5" fill="#fff" opacity="0.7"/><circle cx="50" cy="8" r="1" fill="#fff" opacity="0.6"/>
+        <circle cx="80" cy="20" r="2" fill="#fff" opacity="0.8"/><circle cx="110" cy="10" r="1" fill="#fff" opacity="0.7"/>
+        <circle cx="200" cy="18" r="1.5" fill="#fff" opacity="0.6"/><circle cx="240" cy="8" r="2" fill="#fff" opacity="0.8"/>
+        <circle cx="280" cy="15" r="1" fill="#fff" opacity="0.7"/><circle cx="295" cy="30" r="1.5" fill="#fff"/>
+        <!-- sun -->
+        <circle cx="35" cy="80" r="22" fill="#F1C40F"/>
+        <circle cx="35" cy="80" r="18" fill="#F39C12"/>
+        <!-- sun rays -->
+        <line x1="35" y1="52" x2="35" y2="45" stroke="#F1C40F" stroke-width="2"/>
+        <line x1="35" y1="108" x2="35" y2="115" stroke="#F1C40F" stroke-width="2"/>
+        <line x1="7" y1="80" x2="0" y2="80" stroke="#F1C40F" stroke-width="2"/>
+        <line x1="13" y1="58" x2="8" y2="53" stroke="#F1C40F" stroke-width="2"/>
+        <line x1="57" y1="58" x2="62" y2="53" stroke="#F1C40F" stroke-width="2"/>
+        <text x="35" y="84" text-anchor="middle" font-family="Fredoka One" font-size="8" fill="#7D6608">Sol</text>
+        <!-- moon -->
+        <circle cx="110" cy="80" r="18" fill="#F4D03F"/>
+        <circle cx="120" cy="72" r="14" fill="#0B1426"/>
+        <text x="103" y="84" text-anchor="middle" font-family="Fredoka One" font-size="8" fill="#F4D03F">Lua</text>
+        <!-- planet -->
+        <circle cx="185" cy="80" r="16" fill="#5DADE2"/>
+        <ellipse cx="185" cy="80" rx="24" ry="7" fill="none" stroke="#F39C12" stroke-width="3" opacity="0.7"/>
+        <text x="185" y="84" text-anchor="middle" font-family="Fredoka One" font-size="7" fill="#fff">Planeta</text>
+        <!-- comet -->
+        <ellipse cx="252" cy="55" rx="10" ry="6" fill="#E8E8E8"/>
+        <line x1="242" y1="58" x2="210" y2="75" stroke="#AED6F1" stroke-width="3" opacity="0.5"/>
+        <line x1="242" y1="55" x2="208" y2="68" stroke="#AED6F1" stroke-width="2" opacity="0.4"/>
+        <text x="268" y="52" font-family="Fredoka One" font-size="7" fill="#AED6F1">Cometa</text>
+        <!-- star group -->
+        <circle cx="280" cy="85" r="3" fill="#F1C40F"/>
+        <circle cx="290" cy="78" r="2.5" fill="#F1C40F"/>
+        <circle cx="300" cy="88" r="3" fill="#F1C40F"/>
+        <text x="290" y="100" text-anchor="middle" font-family="Fredoka One" font-size="7" fill="#F1C40F">Estrelas</text>
+      </svg>
+    </div>
+
+    <div class="steps">
+      <div class="step-box"><div class="step-num" style="background:var(--cien);">⭐</div><p><strong>Estrelas:</strong> astros que produzem luz e calor próprios. O Sol é uma estrela! À noite vemos outras estrelas — são muito distantes.</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--cien);">🪐</div><p><strong>Planetas:</strong> astros que giram em torno de uma estrela. Não produzem luz própria — refletem a luz do Sol. A Terra é um planeta!</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--cien);">🌕</div><p><strong>Satélites naturais:</strong> astros que giram em torno de planetas. A Lua é o satélite natural da Terra. Também não tem luz própria.</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--cien);">☄️</div><p><strong>Cometas:</strong> astros formados de gelo e poeira. Quando se aproximam do Sol, formam uma "cauda" luminosa brilhante no céu.</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--cien);">🌌</div><p><strong>Galáxia:</strong> agrupamento de bilhões de estrelas, planetas e outros astros. O Sistema Solar fica dentro da galáxia Via Láctea!</p></div>
+    </div>
+  </div>
+
+  <!-- SISTEMA SOLAR -->
+  <div class="card" style="border-color:var(--cien);">
+    <div class="card-title" style="color:var(--cien);">☀️ 4. Sistema Solar — Os 8 Planetas</div>
+    <p>O Sistema Solar é formado pelo Sol (nossa estrela) e tudo que gira ao seu redor: 8 planetas, satélites, cometas, asteroides e outros. Os planetas estão ordenados por distância do Sol!</p>
+
+    <p style="margin-top:6px;margin-bottom:10px;">Clique em cada planeta para saber uma curiosidade! 👇</p>
+    <div class="planet-row" id="planetRow"></div>
+    <div id="planetInfo" style="background:var(--cien-light);border-radius:10px;padding:11px;font-size:0.84rem;margin-top:8px;min-height:44px;text-align:center;color:var(--cien-dark);font-weight:700;border:2px solid var(--cien);"></div>
+
+    <h4 style="color:var(--cien);margin-top:12px;">📋 Tabela dos planetas:</h4>
+    <div style="overflow-x:auto;">
+      <table class="comp-table">
+        <thead style="background:var(--cien);color:#fff;">
+          <tr><th>#</th><th>Planeta</th><th>Destaque</th></tr>
+        </thead>
+        <tbody>
+          <tr style="background:var(--cien-light)"><td>1</td><td><strong>Mercúrio</strong></td><td>Menor e mais próximo do Sol; sem lua</td></tr>
+          <tr><td>2</td><td><strong>Vênus</strong></td><td>Mais quente de todos; coberto de nuvens</td></tr>
+          <tr style="background:var(--cien-light)"><td>3</td><td><strong>Terra</strong></td><td>Único com vida; tem água líquida</td></tr>
+          <tr><td>4</td><td><strong>Marte</strong></td><td>Planeta vermelho; tem maior vulcão do S.S.</td></tr>
+          <tr style="background:var(--cien-light)"><td>5</td><td><strong>Júpiter</strong></td><td>Maior planeta; tem a Grande Mancha Vermelha</td></tr>
+          <tr><td>6</td><td><strong>Saturno</strong></td><td>Famoso pelos anéis de gelo</td></tr>
+          <tr style="background:var(--cien-light)"><td>7</td><td><strong>Urano</strong></td><td>Gira de lado; cor azul-esverdeada</td></tr>
+          <tr><td>8</td><td><strong>Netuno</strong></td><td>Mais distante; ventos mais fortes do S.S.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tip">💡 <span><strong>Mnemônico:</strong> <strong>Me Vê Tu Mas Já Sempre Útil Nunca</strong> = Mercúrio, Vênus, Terra, Marte, Júpiter, Saturno, Urano, Netuno</span></div>
+
+    <div class="vocab-box">
+      <h4>🇬🇧 English — Solar System</h4>
+      <div class="vocab-grid">
+        <div class="vocab-chip"><div class="en">Solar System</div><div class="pt">Sistema Solar</div></div>
+        <div class="vocab-chip"><div class="en">Sun</div><div class="pt">Sol</div></div>
+        <div class="vocab-chip"><div class="en">planet</div><div class="pt">planeta</div></div>
+        <div class="vocab-chip"><div class="en">Moon</div><div class="pt">Lua</div></div>
+        <div class="vocab-chip"><div class="en">star</div><div class="pt">estrela</div></div>
+        <div class="vocab-chip"><div class="en">comet</div><div class="pt">cometa</div></div>
+        <div class="vocab-chip"><div class="en">galaxy</div><div class="pt">galáxia</div></div>
+        <div class="vocab-chip"><div class="en">universe</div><div class="pt">universo</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUIZ CIEN -->
+  <div class="card" style="border-color:var(--cien);">
+    <div class="card-title" style="color:var(--cien);">🧠 Quiz — Ciências</div>
+    <div class="quiz-block" id="quiz-cien"></div>
+  </div>
+</div>
+
+<!-- ============================================================ GEOGRAFIA -->
+<div id="geo" class="section">
+  <div class="sect-header" style="background:linear-gradient(135deg,var(--geo-dark),var(--geo));">
+    <span class="icon">🗺️</span>
+    <div><h2>Geografia</h2><p>Campo e cidade, maquetes, povos tradicionais e cultura</p></div>
+  </div>
+
+  <!-- CAMPO E CIDADE -->
+  <div class="card" style="border-color:var(--geo);">
+    <div class="card-title" style="color:var(--geo);">🏙️🌾 1. Vida no Campo e na Cidade</div>
+    <p>As pessoas podem viver em diferentes espaços geográficos. Os dois principais são o <strong>campo</strong> (zona rural) e a <strong>cidade</strong> (zona urbana). Cada um tem características, vantagens e desafios diferentes!</p>
+
+    <div class="illus-row">
+      <!-- campo -->
+      <div class="illus-box">
+        <svg width="155" height="130" viewBox="0 0 155 130" style="background:#FEF9E7;border-radius:12px;">
+          <rect width="155" height="130" rx="12" fill="#87CEEB"/>
+          <rect y="80" width="155" height="50" fill="#5D8A3C"/>
+          <!-- house -->
+          <rect x="10" y="50" width="45" height="35" fill="#F5CBA7" stroke="#D68910" stroke-width="1"/>
+          <polygon points="10,50 32,30 55,50" fill="#C0392B"/>
+          <rect x="27" y="65" width="12" height="20" fill="#8B6914"/>
+          <!-- fence -->
+          <line x1="60" y1="80" x2="60" y2="95" stroke="#8B6914" stroke-width="2"/>
+          <line x1="70" y1="80" x2="70" y2="95" stroke="#8B6914" stroke-width="2"/>
+          <line x1="80" y1="80" x2="80" y2="95" stroke="#8B6914" stroke-width="2"/>
+          <line x1="57" y1="85" x2="83" y2="85" stroke="#8B6914" stroke-width="1.5"/>
+          <line x1="57" y1="91" x2="83" y2="91" stroke="#8B6914" stroke-width="1.5"/>
+          <!-- tree -->
+          <rect x="95" y="72" width="7" height="14" fill="#7D6608"/>
+          <circle cx="98" cy="60" r="17" fill="#27AE60"/>
+          <!-- sun -->
+          <circle cx="135" cy="22" r="16" fill="#F1C40F"/>
+          <!-- cow simplified -->
+          <rect x="100" y="98" width="22" height="12" rx="4" fill="#fff" stroke="#888" stroke-width="1"/>
+          <rect x="118" y="93" width="8" height="8" rx="3" fill="#fff" stroke="#888" stroke-width="1"/>
+          <text x="77" y="122" text-anchor="middle" font-family="Fredoka One" font-size="9" fill="#fff">Campo / Zona Rural</text>
+        </svg>
+      </div>
+      <!-- cidade -->
+      <div class="illus-box">
+        <svg width="155" height="130" viewBox="0 0 155 130" style="background:#FEF9E7;border-radius:12px;">
+          <rect width="155" height="130" rx="12" fill="#B0C4DE"/>
+          <rect y="95" width="155" height="35" fill="#555"/>
+          <!-- buildings -->
+          <rect x="5" y="35" width="24" height="65" fill="#ECF0F1" stroke="#BDC3C7" stroke-width="1"/>
+          <rect x="33" y="20" width="30" height="80" fill="#D5D8DC" stroke="#BDC3C7" stroke-width="1"/>
+          <rect x="68" y="45" width="22" height="55" fill="#E8DAEF" stroke="#BDC3C7" stroke-width="1"/>
+          <rect x="95" y="30" width="28" height="70" fill="#D6EAF8" stroke="#BDC3C7" stroke-width="1"/>
+          <rect x="128" y="50" width="20" height="50" fill="#FDECEA" stroke="#BDC3C7" stroke-width="1"/>
+          <!-- windows -->
+          <rect x="9" y="45" width="6" height="6" fill="#AED6F1"/><rect x="18" y="45" width="6" height="6" fill="#AED6F1"/>
+          <rect x="9" y="56" width="6" height="6" fill="#AED6F1"/><rect x="18" y="56" width="6" height="6" fill="#AED6F1"/>
+          <rect x="38" y="30" width="7" height="7" fill="#AED6F1"/><rect x="49" y="30" width="7" height="7" fill="#AED6F1"/>
+          <rect x="38" y="42" width="7" height="7" fill="#AED6F1"/><rect x="49" y="42" width="7" height="7" fill="#AED6F1"/>
+          <!-- car -->
+          <rect x="20" y="104" width="30" height="12" rx="4" fill="#E74C3C"/>
+          <circle cx="25" cy="118" r="4" fill="#333"/><circle cx="45" cy="118" r="4" fill="#333"/>
+          <text x="77" y="128" text-anchor="middle" font-family="Fredoka One" font-size="9" fill="#fff">Cidade / Zona Urbana</text>
+        </svg>
+      </div>
+    </div>
+
+    <table class="comp-table" style="margin-top:8px;">
+      <thead style="background:var(--geo);color:#fff;">
+        <tr><th>Aspecto</th><th>🌾 Campo</th><th>🏙️ Cidade</th></tr>
+      </thead>
+      <tbody>
+        <tr style="background:var(--geo-light)"><td><strong>Atividade</strong></td><td>Agricultura, pecuária, pesca</td><td>Comércio, serviços, indústria</td></tr>
+        <tr><td><strong>Paisagem</strong></td><td>Natureza, plantações, animais</td><td>Prédios, ruas, semáforos</td></tr>
+        <tr style="background:var(--geo-light)"><td><strong>Densidade</strong></td><td>Menos pessoas</td><td>Mais pessoas (mais densa)</td></tr>
+        <tr><td><strong>Transporte</strong></td><td>Trator, cavalo, caminhão</td><td>Ônibus, metrô, carro</td></tr>
+        <tr style="background:var(--geo-light)"><td><strong>Serviços</strong></td><td>Poucos (às vezes distantes)</td><td>Muitos (hospital, escola, banco)</td></tr>
+        <tr><td><strong>Meio ambiente</strong></td><td>Mais verde, ar mais limpo</td><td>Mais poluição, menos natureza</td></tr>
+      </tbody>
+    </table>
+
+    <div class="tip">💡 <span>Campo e cidade <strong>dependem um do outro</strong>! O campo produz alimentos para as cidades, e as cidades fornecem produtos industrializados, serviços e tecnologia para o campo.</span></div>
+
+    <div class="vocab-box">
+      <h4>🇬🇧 English — Places &amp; Geography</h4>
+      <div class="vocab-grid">
+        <div class="vocab-chip"><div class="en">countryside</div><div class="pt">campo/zona rural</div></div>
+        <div class="vocab-chip"><div class="en">city / urban</div><div class="pt">cidade / urbano</div></div>
+        <div class="vocab-chip"><div class="en">farm</div><div class="pt">fazenda/sítio</div></div>
+        <div class="vocab-chip"><div class="en">building</div><div class="pt">prédio</div></div>
+        <div class="vocab-chip"><div class="en">nature</div><div class="pt">natureza</div></div>
+        <div class="vocab-chip"><div class="en">pollution</div><div class="pt">poluição</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAQUETE -->
+  <div class="card" style="border-color:var(--geo);">
+    <div class="card-title" style="color:var(--geo);">🏘️ 2. Maquetes que Representam Cidades</div>
+    <p>Uma <strong>maquete</strong> é uma representação em <strong>três dimensões (3D)</strong> de um espaço real, construída em escala reduzida. É como se fosse uma "miniatura" do lugar!</p>
+
+    <div class="illus-row">
+      <svg width="220" height="140" viewBox="0 0 220 140" style="background:#FEF9E7;border-radius:14px;">
+        <!-- base -->
+        <ellipse cx="110" cy="118" rx="100" ry="18" fill="#D4A76A" opacity="0.7"/>
+        <!-- buildings isometric -->
+        <!-- building 1 -->
+        <polygon points="30,95 30,55 60,45 60,85" fill="#BDC3C7" stroke="#95A5A6" stroke-width="1"/>
+        <polygon points="30,55 60,45 80,58 50,68" fill="#ECF0F1" stroke="#95A5A6" stroke-width="1"/>
+        <polygon points="60,45 60,85 80,98 80,58" fill="#D5D8DC" stroke="#95A5A6" stroke-width="1"/>
+        <!-- building 2 -->
+        <polygon points="75,90 75,40 105,30 105,80" fill="#A9CCE3" stroke="#5DADE2" stroke-width="1"/>
+        <polygon points="75,40 105,30 125,43 95,53" fill="#D6EAF8" stroke="#5DADE2" stroke-width="1"/>
+        <polygon points="105,30 105,80 125,93 125,43" fill="#AED6F1" stroke="#5DADE2" stroke-width="1"/>
+        <!-- road -->
+        <rect x="130" y="70" width="70" height="40" rx="3" fill="#555"/>
+        <line x1="165" y1="72" x2="165" y2="108" stroke="#F1C40F" stroke-width="2" stroke-dasharray="6,4"/>
+        <!-- tree -->
+        <rect x="140" y="58" width="5" height="14" fill="#7D6608"/>
+        <circle cx="142" cy="50" r="11" fill="#27AE60"/>
+        <!-- label -->
+        <text x="110" y="130" text-anchor="middle" font-family="Fredoka One" font-size="10" fill="#D68910">Maquete de cidade</text>
+      </svg>
+    </div>
+
+    <div class="steps">
+      <div class="step-box"><div class="step-num" style="background:var(--geo);">1</div><p>A maquete mostra como um espaço está <strong>organizado</strong>: onde ficam as ruas, praças, escolas, casas, rios.</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--geo);">2</div><p>É construída em <strong>escala</strong> — tudo fica menor que o real, mas mantém as proporções. Ex: 1 cm na maquete = 100 m na cidade.</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--geo);">3</div><p>Ajuda arquitetos, planejadores e estudantes a <strong>visualizar e planejar</strong> espaços antes de construí-los.</p></div>
+    </div>
+  </div>
+
+  <!-- POVOS TRADICIONAIS -->
+  <div class="card" style="border-color:var(--geo);">
+    <div class="card-title" style="color:var(--geo);">🌍 3. Povos e Comunidades Tradicionais</div>
+    <p>O Brasil é um país muito diverso! Existem <strong>povos e comunidades tradicionais</strong> que vivem de formas diferentes das cidades convencionais, com culturas, saberes e tradições únicas que devemos respeitar e valorizar.</p>
+
+    <div class="two-col">
+      <div class="info-box" style="background:var(--geo-light);border-color:var(--geo);">
+        <p style="font-weight:800;color:var(--geo-dark);margin-bottom:6px;">🪶 Povos Indígenas</p>
+        <ul>
+          <li>Vivem em aldeias, geralmente próximas à natureza</li>
+          <li>Falam línguas próprias além do português</li>
+          <li>Têm saberes tradicionais sobre plantas medicinais, animais, ciclos da natureza</li>
+          <li>Produzem artesanato, cerâmica e tecidos únicos</li>
+        </ul>
+      </div>
+      <div class="info-box" style="background:var(--geo-light);border-color:var(--geo);">
+        <p style="font-weight:800;color:var(--geo-dark);margin-bottom:6px;">🥁 Quilombolas</p>
+        <ul>
+          <li>Descendentes de africanos escravizados que fugiram e formaram comunidades livres</li>
+          <li>Preservam músicas, danças e culinárias africanas</li>
+          <li>Vivem em quilombos reconhecidos pelo governo</li>
+          <li>Lutam pelo direito à terra e à cultura</li>
+        </ul>
+      </div>
+    </div>
+    <div class="two-col" style="margin-top:8px;">
+      <div class="info-box" style="background:var(--geo-light);border-color:var(--geo);">
+        <p style="font-weight:800;color:var(--geo-dark);margin-bottom:5px;">🐟 Ribeirinhos e Pescadores</p>
+        <ul>
+          <li>Vivem às margens de rios, lagos e mares</li>
+          <li>Têm a pesca como principal atividade</li>
+          <li>Sabem ler as cheias dos rios e migrar com as estações</li>
+        </ul>
+      </div>
+      <div class="info-box" style="background:var(--geo-light);border-color:var(--geo);">
+        <p style="font-weight:800;color:var(--geo-dark);margin-bottom:5px;">🌊 Caiçaras e Seringueiros</p>
+        <ul>
+          <li>Caiçaras: pescadores do litoral sul e sudeste</li>
+          <li>Seringueiros: coletam látex da seringueira na Amazônia</li>
+          <li>Cada grupo tem modo de vida ligado ao ambiente</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4 style="color:var(--geo);margin-top:10px;">🎭 Manifestações Culturais</h4>
+    <p>Cada povo e comunidade tem suas próprias <strong>manifestações culturais</strong> — formas de expressar sua identidade, história e visão de mundo.</p>
+    <div class="steps">
+      <div class="step-box"><div class="step-num" style="background:var(--geo);">🎵</div><p><strong>Música e dança:</strong> samba, forró, bumba-meu-boi, ciranda, danças indígenas — cada região tem ritmos únicos!</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--geo);">🍲</div><p><strong>Culinária:</strong> cada cultura contribuiu com pratos típicos. Feijoada (africana), pão de queijo (mineiro), sushi adaptado (japonesa)...</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--geo);">🎉</div><p><strong>Festas populares:</strong> Festa Junina, Carnaval, festas religiosas — celebrações que misturam diversas influências culturais.</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--geo);">🖼️</div><p><strong>Artesanato:</strong> cerâmicas, bordados, esculturas, redes — cada povo produz arte que conta sua história.</p></div>
+    </div>
+
+    <div class="vocab-box">
+      <h4>🇬🇧 English — Culture &amp; Community</h4>
+      <div class="vocab-grid">
+        <div class="vocab-chip"><div class="en">culture</div><div class="pt">cultura</div></div>
+        <div class="vocab-chip"><div class="en">tradition</div><div class="pt">tradição</div></div>
+        <div class="vocab-chip"><div class="en">community</div><div class="pt">comunidade</div></div>
+        <div class="vocab-chip"><div class="en">indigenous</div><div class="pt">indígena</div></div>
+        <div class="vocab-chip"><div class="en">heritage</div><div class="pt">patrimônio</div></div>
+        <div class="vocab-chip"><div class="en">diversity</div><div class="pt">diversidade</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUIZ GEO -->
+  <div class="card" style="border-color:var(--geo);">
+    <div class="card-title" style="color:var(--geo);">🧠 Quiz — Geografia</div>
+    <div class="quiz-block" id="quiz-geo"></div>
+  </div>
+</div>
+
+<!-- ============================================================ HISTÓRIA -->
+<div id="hist" class="section">
+  <div class="sect-header" style="background:linear-gradient(135deg,var(--hist-dark),var(--hist));">
+    <span class="icon">🏛️</span>
+    <div><h2>História</h2><p>Câmara Municipal, município e desafios sociais</p></div>
+  </div>
+
+  <!-- CÂMARA E PREFEITURA -->
+  <div class="card" style="border-color:var(--hist);">
+    <div class="card-title" style="color:var(--hist);">🏛️ 1. Câmara Municipal e Prefeitura</div>
+    <p>Todo município brasileiro é <strong>governado democraticamente</strong> por dois órgãos principais: a <strong>Prefeitura</strong> e a <strong>Câmara Municipal</strong>. Eles têm funções diferentes mas trabalham juntos!</p>
+
+    <div class="illus-row">
+      <svg width="320" height="150" viewBox="0 0 320 150" style="background:#F5EEF8;border-radius:14px;">
+        <!-- prefeitura building -->
+        <rect x="15" y="50" width="100" height="80" fill="#D7BDE2" stroke="#7D3C98" stroke-width="2" rx="5"/>
+        <polygon points="15,50 65,18 115,50" fill="#7D3C98"/>
+        <rect x="55" y="95" width="22" height="35" fill="#7D3C98"/>
+        <!-- flag -->
+        <line x1="65" y1="10" x2="65" y2="0" stroke="#888" stroke-width="1.5"/>
+        <rect x="65" y="0" width="18" height="10" fill="#27AE60"/>
+        <!-- windows -->
+        <rect x="28" y="62" width="14" height="14" rx="2" fill="#AED6F1"/><rect x="48" y="62" width="14" height="14" rx="2" fill="#AED6F1"/>
+        <rect x="68" y="62" width="14" height="14" rx="2" fill="#AED6F1"/><rect x="88" y="62" width="14" height="14" rx="2" fill="#AED6F1"/>
+        <text x="65" y="142" text-anchor="middle" font-family="Fredoka One" font-size="11" fill="#7D3C98">Prefeitura</text>
+        <!-- label prefeito -->
+        <text x="65" y="14" text-anchor="middle" font-family="Nunito" font-size="8" fill="#7D3C98" font-weight="bold">👤 Prefeito(a)</text>
+
+        <!-- arrow between -->
+        <line x1="125" y1="90" x2="195" y2="90" stroke="#7D3C98" stroke-width="2" stroke-dasharray="5,3"/>
+        <text x="160" y="84" text-anchor="middle" font-family="Nunito" font-size="7" fill="#7D3C98" font-weight="bold">fiscaliza</text>
+        <text x="160" y="98" text-anchor="middle" font-family="Nunito" font-size="7" fill="#7D3C98">aprovam leis</text>
+
+        <!-- câmara building -->
+        <rect x="200" y="50" width="110" height="80" fill="#EBDEF0" stroke="#7D3C98" stroke-width="2" rx="5"/>
+        <!-- columns -->
+        <rect x="212" y="30" width="9" height="22" fill="#7D3C98"/>
+        <rect x="226" y="35" width="9" height="17" fill="#7D3C98"/>
+        <rect x="240" y="30" width="9" height="22" fill="#7D3C98"/>
+        <rect x="254" y="35" width="9" height="17" fill="#7D3C98"/>
+        <rect x="268" y="30" width="9" height="22" fill="#7D3C98"/>
+        <rect x="282" y="35" width="9" height="17" fill="#7D3C98"/>
+        <rect x="200" y="48" width="110" height="8" fill="#7D3C98" opacity="0.4"/>
+        <!-- windows -->
+        <rect x="210" y="68" width="12" height="12" rx="2" fill="#AED6F1"/><rect x="228" y="68" width="12" height="12" rx="2" fill="#AED6F1"/>
+        <rect x="246" y="68" width="12" height="12" rx="2" fill="#AED6F1"/><rect x="264" y="68" width="12" height="12" rx="2" fill="#AED6F1"/>
+        <rect x="282" y="68" width="12" height="12" rx="2" fill="#AED6F1"/>
+        <text x="255" y="142" text-anchor="middle" font-family="Fredoka One" font-size="11" fill="#7D3C98">Câmara Municipal</text>
+        <text x="255" y="22" text-anchor="middle" font-family="Nunito" font-size="8" fill="#7D3C98" font-weight="bold">👥 Vereadores</text>
+      </svg>
+    </div>
+
+    <div class="two-col">
+      <div class="info-box" style="background:var(--hist-light);border-color:var(--hist);">
+        <p style="font-weight:800;color:var(--hist-dark);margin-bottom:6px;">🏢 Prefeitura Municipal</p>
+        <ul>
+          <li>Chefiada pelo <strong>Prefeito(a)</strong>, eleito pelo povo a cada 4 anos</li>
+          <li><strong>Executa</strong> os serviços públicos do município</li>
+          <li>Cuida de: escolas municipais, postos de saúde, ruas, praças, iluminação</li>
+          <li>Cria e executa o orçamento da cidade</li>
+          <li>Assina leis aprovadas pela Câmara</li>
+        </ul>
+      </div>
+      <div class="info-box" style="background:var(--hist-light);border-color:var(--hist);">
+        <p style="font-weight:800;color:var(--hist-dark);margin-bottom:6px;">🏛️ Câmara Municipal</p>
+        <ul>
+          <li>Formada pelos <strong>Vereadores</strong>, eleitos pelo povo a cada 4 anos</li>
+          <li><strong>Cria, aprova e modifica leis</strong> municipais</li>
+          <li>Fiscaliza e controla as ações da Prefeitura</li>
+          <li>Aprova ou rejeita o orçamento da cidade</li>
+          <li>Representa os diferentes bairros e grupos da cidade</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="important">📢 <span><strong>Lembre-se:</strong> Prefeitura = executa (faz). Câmara = legisla (cria as leis) e fiscaliza (controla). São poderes diferentes mas complementares!</span></div>
+
+    <div class="vocab-box">
+      <h4>🇬🇧 English — Government &amp; Democracy</h4>
+      <div class="vocab-grid">
+        <div class="vocab-chip"><div class="en">government</div><div class="pt">governo</div></div>
+        <div class="vocab-chip"><div class="en">mayor</div><div class="pt">prefeito(a)</div></div>
+        <div class="vocab-chip"><div class="en">city council</div><div class="pt">câmara municipal</div></div>
+        <div class="vocab-chip"><div class="en">councillor</div><div class="pt">vereador(a)</div></div>
+        <div class="vocab-chip"><div class="en">law</div><div class="pt">lei</div></div>
+        <div class="vocab-chip"><div class="en">democracy</div><div class="pt">democracia</div></div>
+        <div class="vocab-chip"><div class="en">election</div><div class="pt">eleição</div></div>
+        <div class="vocab-chip"><div class="en">citizen</div><div class="pt">cidadão</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FORMAÇÃO DO MUNICÍPIO -->
+  <div class="card" style="border-color:var(--hist);">
+    <div class="card-title" style="color:var(--hist);">🗺️ 2. Formação de um Município</div>
+    <p>Um <strong>município</strong> é a menor divisão política e administrativa do Brasil. É formado pela área urbana (cidade) + área rural (campo/distritos). Cada município tem autonomia para criar suas próprias leis e organizar seus serviços!</p>
+
+    <h4 style="color:var(--hist);">📍 O que forma um município?</h4>
+    <div class="steps">
+      <div class="step-box"><div class="step-num" style="background:var(--hist);">🌾</div><p><strong>Território:</strong> área geográfica com limites definidos, incluindo zona urbana e zona rural.</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--hist);">👥</div><p><strong>População:</strong> os moradores que vivem nesse território e participam da vida política e social.</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--hist);">🏛️</div><p><strong>Governo local:</strong> Prefeitura + Câmara Municipal — responsáveis pela administração e representação do povo.</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--hist);">⚖️</div><p><strong>Leis próprias:</strong> cada município tem sua Lei Orgânica (como uma "constituição" local).</p></div>
+    </div>
+
+    <h4 style="color:var(--hist);margin-top:10px;">🔍 Fatores que marcam a formação histórica de um município:</h4>
+    <div class="two-col">
+      <div class="info-box" style="background:var(--hist-light);border-color:var(--hist);">
+        <p style="font-weight:800;color:var(--hist-dark);margin-bottom:5px;">📜 Fatores históricos</p>
+        <ul>
+          <li>Comércio e entreposto de mercadorias</li>
+          <li>Missões religiosas / igrejas</li>
+          <li>Mineração (ouro, pedras preciosas)</li>
+          <li>Estações de trem ou portos</li>
+          <li>Imigração europeia e asiática</li>
+        </ul>
+      </div>
+      <div class="info-box" style="background:var(--hist-light);border-color:var(--hist);">
+        <p style="font-weight:800;color:var(--hist-dark);margin-bottom:5px;">👤 Agentes envolvidos</p>
+        <ul>
+          <li>Moradores e trabalhadores que se fixaram</li>
+          <li>Líderes comunitários e religiosos</li>
+          <li>Poder público (governo estadual)</li>
+          <li>Empresários e fazendeiros</li>
+          <li>Imigrantes que trouxeram novas culturas</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tip">💡 <span>Todo município tem três símbolos oficiais: <strong>Brasão de armas</strong> (símbolo histórico), <strong>Bandeira</strong> (representa a identidade) e <strong>Hino</strong> (canção oficial). Você conhece os de Curitiba?</span></div>
+  </div>
+
+  <!-- DESAFIOS -->
+  <div class="card" style="border-color:var(--hist);">
+    <div class="card-title" style="color:var(--hist);">⚠️ 3. Desafios Sociais e Ambientais dos Municípios</div>
+    <p>Os municípios brasileiros enfrentam <strong>desafios</strong> que afetam a qualidade de vida das pessoas. Conhecê-los é o primeiro passo para agir como cidadão!</p>
+
+    <div class="two-col">
+      <div class="info-box" style="background:#FEF9E7;border-color:#E74C3C;border-color:#E67E22;">
+        <p style="font-weight:800;color:#CA6F1E;margin-bottom:6px;">👥 Desafios Sociais</p>
+        <ul>
+          <li><strong>Desigualdade:</strong> diferença grande entre ricos e pobres</li>
+          <li><strong>Falta de moradia:</strong> famílias sem casa adequada</li>
+          <li><strong>Educação:</strong> escolas lotadas ou de difícil acesso</li>
+          <li><strong>Saúde:</strong> falta de hospitais e médicos</li>
+          <li><strong>Violência:</strong> falta de segurança pública</li>
+          <li><strong>Saneamento básico:</strong> sem água tratada ou esgoto</li>
+        </ul>
+      </div>
+      <div class="info-box" style="background:var(--cien-light);border-color:var(--cien);">
+        <p style="font-weight:800;color:var(--cien-dark);margin-bottom:6px;">🌿 Desafios Ambientais</p>
+        <ul>
+          <li><strong>Poluição do ar:</strong> gases de carros e fábricas</li>
+          <li><strong>Poluição da água:</strong> rios com esgoto e lixo</li>
+          <li><strong>Desmatamento:</strong> destruição de florestas</li>
+          <li><strong>Enchentes:</strong> construções em áreas de risco</li>
+          <li><strong>Lixo:</strong> descarte inadequado de resíduos</li>
+          <li><strong>Ilhas de calor:</strong> cidades muito quentes</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4 style="color:var(--hist);margin-top:10px;">🌱 Como esses desafios impactam diferentes grupos?</h4>
+    <div class="steps">
+      <div class="step-box"><div class="step-num" style="background:var(--hist);">👶</div><p><strong>Crianças:</strong> poluição afeta o desenvolvimento; falta de escola limita oportunidades; enchentes destroem brinquedos e casas.</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--hist);">👴</div><p><strong>Idosos:</strong> precisam mais de saúde e transporte acessível; enchentes e calor extremo são mais perigosos para eles.</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--hist);">🏚️</div><p><strong>Populações vulneráveis:</strong> moradores de comunidades periféricas sofrem mais com enchentes, falta de saneamento e violência.</p></div>
+    </div>
+
+    <div class="important">🌍 <span><strong>Participação cidadã é fundamental!</strong> Votar, cobrar autoridades, separar lixo, economizar água, respeitar a natureza — cada ação nossa conta para melhorar o município.</span></div>
+
+    <div class="vocab-box">
+      <h4>🇬🇧 English — Social &amp; Environmental Challenges</h4>
+      <div class="vocab-grid">
+        <div class="vocab-chip"><div class="en">challenge</div><div class="pt">desafio</div></div>
+        <div class="vocab-chip"><div class="en">inequality</div><div class="pt">desigualdade</div></div>
+        <div class="vocab-chip"><div class="en">pollution</div><div class="pt">poluição</div></div>
+        <div class="vocab-chip"><div class="en">deforestation</div><div class="pt">desmatamento</div></div>
+        <div class="vocab-chip"><div class="en">flooding</div><div class="pt">enchente</div></div>
+        <div class="vocab-chip"><div class="en">citizen</div><div class="pt">cidadão</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUIZ HIST -->
+  <div class="card" style="border-color:var(--hist);">
+    <div class="card-title" style="color:var(--hist);">🧠 Quiz — História</div>
+    <div class="quiz-block" id="quiz-hist"></div>
+  </div>
+</div>
+
+<!-- ============================================================ ARTE -->
+<div id="arte" class="section">
+  <div class="sect-header" style="background:linear-gradient(135deg,var(--arte-dark),var(--arte));">
+    <span class="icon">🎨</span>
+    <div><h2>Arte</h2><p>Leonardo da Vinci, futebol e linguagens artísticas</p></div>
+  </div>
+
+  <div class="card" style="border-color:var(--arte);">
+    <div class="card-title" style="color:var(--arte);">👨‍🎨 Leonardo da Vinci</div>
+    <p>Leonardo foi um dos maiores gênios da história humana! Nasceu em <strong>Vinci, Itália, em 1452</strong> e morreu em 1519. Viveu durante o período chamado <strong>Renascimento</strong>, uma época de grande valorização da arte, ciência e do ser humano.</p>
+    <div class="steps">
+      <div class="step-box"><div class="step-num" style="background:var(--arte);">🖼️</div><p><strong>Pintor:</strong> criou obras-primas como <em>Mona Lisa</em> e <em>A Última Ceia</em>. Usou técnicas inovadoras como o <em>sfumato</em> (sombras suaves).</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--arte);">⚙️</div><p><strong>Inventor:</strong> projetou máquinas voadoras, tanques de guerra, helicópteros — séculos antes de existirem! Muitos de seus projetos só foram construídos no século XX.</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--arte);">🔬</div><p><strong>Cientista:</strong> estudou anatomia humana, dissecando corpos para entender como funcionamos. Seus desenhos do corpo humano são precisos até hoje.</p></div>
+      <div class="step-box"><div class="step-num" style="background:var(--arte);">📐</div><p><strong>O Homem Vitruviano:</strong> seu desenho mais famoso após a Mona Lisa — mostra as proporções ideais do corpo humano dentro de um círculo e um quadrado.</p></div>
+    </div>
+    <div class="vocab-box">
+      <h4>🇬🇧 English — Art &amp; History</h4>
+      <div class="vocab-grid">
+        <div class="vocab-chip"><div class="en">Renaissance</div><div class="pt">Renascimento</div></div>
+        <div class="vocab-chip"><div class="en">masterpiece</div><div class="pt">obra-prima</div></div>
+        <div class="vocab-chip"><div class="en">inventor</div><div class="pt">inventor</div></div>
+        <div class="vocab-chip"><div class="en">genius</div><div class="pt">gênio</div></div>
+        <div class="vocab-chip"><div class="en">painting</div><div class="pt">pintura</div></div>
+        <div class="vocab-chip"><div class="en">sculpture</div><div class="pt">escultura</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="border-color:var(--arte);">
+    <div class="card-title" style="color:var(--arte);">⚽ Arte e Futebol — 3 Linguagens</div>
+    <p>O futebol, além de esporte, é fonte de inspiração artística! Ele aparece em <strong>três grandes linguagens da arte</strong>:</p>
+    <div class="two-col">
+      <div class="info-box" style="background:var(--arte-light);border-color:var(--arte);">
+        <p style="font-weight:800;color:var(--arte-dark);margin-bottom:5px;">🖼️ Artes Visuais</p>
+        <ul><li>Pinturas, esculturas e gravuras de jogadores</li><li>Grafite em muros retratando ídolos</li><li>Fotografias artísticas de jogadas</li><li>Pôsteres e ilustrações de copas do mundo</li></ul>
+      </div>
+      <div class="info-box" style="background:var(--arte-light);border-color:var(--arte);">
+        <p style="font-weight:800;color:var(--arte-dark);margin-bottom:5px;">💃 Dança</p>
+        <ul><li>Movimentos do jogo viram coreografia</li><li>Comemoração de gol como dança</li><li>Danças folclóricas ligadas ao esporte</li><li>Expressão corporal inspirada no futebol</li></ul>
+      </div>
+    </div>
+    <div class="info-box" style="background:var(--arte-light);border-color:var(--arte);margin-top:8px;">
+      <p style="font-weight:800;color:var(--arte-dark);margin-bottom:5px;">🎵 Música</p>
+      <ul><li>Hinos de times cantados nas arquibancadas</li><li>Sambas-enredo sobre o futebol brasileiro</li><li>Canções sobre jogadores lendários</li><li>Marchinhas e músicas de torcida</li></ul>
+    </div>
+    <div class="vocab-box">
+      <h4>🇬🇧 English — The Arts</h4>
+      <div class="vocab-grid">
+        <div class="vocab-chip"><div class="en">visual arts</div><div class="pt">artes visuais</div></div>
+        <div class="vocab-chip"><div class="en">dance</div><div class="pt">dança</div></div>
+        <div class="vocab-chip"><div class="en">music</div><div class="pt">música</div></div>
+        <div class="vocab-chip"><div class="en">inspired</div><div class="pt">inspirado</div></div>
+        <div class="vocab-chip"><div class="en">creativity</div><div class="pt">criatividade</div></div>
+        <div class="vocab-chip"><div class="en">expression</div><div class="pt">expressão</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="border-color:var(--arte);">
+    <div class="card-title" style="color:var(--arte);">🧠 Quiz — Arte</div>
+    <div class="quiz-block" id="quiz-arte"></div>
+  </div>
+</div>
+
+<!-- SCORE PANEL -->
+<div class="score-panel">⭐ Pontos: <span class="score-val" id="scoreVal">0</span></div>
+
+<script>
+// ===================== DATA =====================
+const quizData = {
+  pt:[
+    {q:"Quantas sílabas tem a palavra 'borboleta'?",opts:["2 — dissílaba","3 — trissílaba","4 — polissílaba","1 — monossílaba"],ans:2,exp:"bor·bo·le·ta = 4 sílabas = polissílaba"},
+    {q:"Em qual sílaba está o acento tônico em 'ÁRvore'?",opts:["Última","Penúltima","Antepenúltima","Não tem"],ans:2,exp:"ÁR·vo·re — tônica na antepenúltima = proparoxítona. Sempre leva acento gráfico!"},
+    {q:"Qual classificação é CORRETA para a palavra 'café'?",opts:["Paroxítona","Proparoxítona","Oxítona","Monossílaba"],ans:2,exp:"ca·FÉ — tônica na última sílaba = oxítona. Termina em vogal aberta acentuada."},
+    {q:"O relato de memórias é escrito em qual pessoa?",opts:["3ª pessoa","1ª pessoa","2ª pessoa","Qualquer uma"],ans:1,exp:"1ª pessoa (eu, minha, meu) porque conta algo que aconteceu com quem escreve."},
+    {q:"Qual frase pertence a um relato de memórias?",opts:["Era uma vez um dragão vermelho...","João foi ao mercado comprar pão.","Eu lembro do dia em que vi o mar pela primeira vez.","A Terra gira em torno do Sol."],ans:2,exp:"'Eu lembro...' = 1ª pessoa + verbo no passado + evento real = relato de memórias!"},
+  ],
+  mat:[
+    {q:"Quanto é 175 + 248?",opts:["413","423","323","433"],ans:1,exp:"175 + 248 = 423. Atenção ao reagrupamento: 5+8=13, escreve 3 e carrega 1."},
+    {q:"Qual figura geométrica não plana tem a forma de uma bola?",opts:["Cubo","Cilindro","Esfera","Pirâmide"],ans:2,exp:"A esfera é a figura geométrica não plana que tem a forma de uma bola. Não tem faces planas nem arestas."},
+    {q:"No gráfico de barras, o que fica no eixo vertical (Y)?",opts:["Nomes das categorias","Quantidades/números","Cores","Datas"],ans:1,exp:"O eixo vertical (Y) mostra as quantidades. O eixo horizontal (X) mostra as categorias."},
+    {q:"Quanto é 300 − 137?",opts:["173","163","183","153"],ans:1,exp:"300 − 137 = 163. Precisamos 'emprestar' dezenas para fazer a subtração."},
+    {q:"Qual figura geométrica NÃO tem arestas?",opts:["Cubo","Pirâmide","Bloco retangular","Esfera"],ans:3,exp:"A esfera não tem arestas nem vértices — sua superfície é completamente curva. Cilindro e cone também não têm arestas!"},
+  ],
+  cien:[
+    {q:"Qual é o 3º planeta do Sistema Solar?",opts:["Marte","Vênus","Terra","Júpiter"],ans:2,exp:"A Terra é o 3º planeta, depois de Mercúrio e Vênus. Me Vê TU Mas Já Sempre Útil Nunca!"},
+    {q:"O movimento de ROTAÇÃO da Terra causa o quê?",opts:["As estações do ano","A chuva","O dia e a noite","As marés"],ans:2,exp:"A rotação (girar em torno de si) causa o dia e a noite. A TRANSLAÇÃO causa as estações do ano."},
+    {q:"Qual representação da Terra é mais fiel à sua forma real?",opts:["Mapa mundi","Globo terrestre","Foto de avião","Maquete"],ans:1,exp:"O globo terrestre tem forma esférica, mais próxima da forma real da Terra. O mapa distorce formas."},
+    {q:"Quantos planetas tem o Sistema Solar?",opts:["7","8","9","10"],ans:1,exp:"8 planetas: Mercúrio, Vênus, Terra, Marte, Júpiter, Saturno, Urano e Netuno. Plutão foi reclassificado em 2006."},
+    {q:"O que é um cometa?",opts:["Uma estrela que explodiu","Um astro de gelo e poeira com cauda luminosa","Um planeta sem atmosfera","Um satélite da Terra"],ans:1,exp:"Cometas são astros formados de gelo e poeira. Quando se aproximam do Sol, formam uma cauda brilhante visível no céu."},
+  ],
+  geo:[
+    {q:"O que caracteriza a vida no CAMPO?",opts:["Muitos prédios e fábricas","Agricultura, pecuária e contato com a natureza","Metrô e ônibus","Shoppings e supermercados"],ans:1,exp:"O campo (zona rural) se caracteriza por atividades como agricultura, pecuária e maior contato com a natureza."},
+    {q:"O que é uma maquete?",opts:["Um mapa plano","Uma representação 3D em escala reduzida","Uma fotografia aérea","Um desenho de cidade"],ans:1,exp:"Maquete é uma representação tridimensional (3D) de um espaço, construída em escala reduzida."},
+    {q:"Indígenas e quilombolas são exemplos de...",opts:["Imigrantes europeus","Povos e comunidades tradicionais","Moradores de metrópoles","Trabalhadores industriais"],ans:1,exp:"Indígenas e quilombolas são povos e comunidades tradicionais com culturas, línguas e modos de vida próprios."},
+    {q:"Campo e cidade se relacionam como?",opts:["São independentes","Um não precisa do outro","São interdependentes — se complementam","Competem entre si"],ans:2,exp:"Campo e cidade são INTERDEPENDENTES: o campo abastece as cidades com alimentos, e as cidades fornecem produtos, serviços e tecnologia ao campo."},
+  ],
+  hist:[
+    {q:"Quem compõe a Câmara Municipal?",opts:["Prefeitos","Governadores","Vereadores","Deputados"],ans:2,exp:"A Câmara Municipal é composta por vereadores, eleitos pela população do município."},
+    {q:"Qual é a principal função da Prefeitura?",opts:["Criar leis estaduais","Executar serviços para a cidade","Fiscalizar o estado","Julgar crimes municipais"],ans:1,exp:"A Prefeitura EXECUTA os serviços do município: saúde, educação, transporte, etc. É chefiada pelo(a) prefeito(a)."},
+    {q:"Poluição e enchentes são exemplos de desafios...",opts:["Culturais","Econômicos","Ambientais","Históricos"],ans:2,exp:"Poluição, enchentes e desmatamento são desafios AMBIENTAIS dos municípios brasileiros."},
+    {q:"O que caracteriza um município?",opts:["Apenas a cidade com prédios","Território, população e governo local","Somente a zona rural","Apenas a câmara municipal"],ans:1,exp:"Um município é formado por: território (área geográfica), população (moradores) e governo local (Prefeitura + Câmara)."},
+  ],
+  arte:[
+    {q:"Leonardo da Vinci era apenas pintor?",opts:["Sim, só pintor","Não, era pintor, cientista, inventor e muito mais","Sim, só escultor","Não, era apenas músico"],ans:1,exp:"Da Vinci foi um gênio múltiplo: pintor, escultor, arquiteto, inventor, músico, anatomista e escritor!"},
+    {q:"Qual obra famosa Leonardo da Vinci pintou?",opts:["A Guernica","O Grito","Mona Lisa","Noite Estrelada"],ans:2,exp:"A Mona Lisa (também chamada Gioconda) é a obra mais famosa de Leonardo da Vinci."},
+    {q:"Que linguagem artística usa movimentos do corpo para se expressar?",opts:["Música","Dança","Pintura","Escultura"],ans:1,exp:"A dança usa os movimentos do corpo como linguagem artística de expressão."},
+  ],
+};
+
+const planets=[
+  {n:"Mercúrio",c:"#A0522D",r:9,info:"🪨 Mercúrio: menor e mais próximo do Sol. Não tem lua. Dia muito quente e noite muito fria!"},
+  {n:"Vênus",c:"#FFD700",r:12,info:"☁️ Vênus: o planeta MAIS QUENTE! Coberto por nuvens densas de ácido sulfúrico."},
+  {n:"Terra",c:"#3498DB",r:13,info:"🌍 Terra: nosso lar! Único planeta com vida conhecida. Tem água líquida e atmosfera protetora."},
+  {n:"Marte",c:"#E74C3C",r:10,info:"🔴 Marte: o planeta vermelho! Tem o maior vulcão do Sistema Solar: o Monte Olimpo."},
+  {n:"Júpiter",c:"#D2691E",r:24,info:"🌪️ Júpiter: o MAIOR de todos! Tem uma tempestade gigante chamada Grande Mancha Vermelha há séculos."},
+  {n:"Saturno",c:"#F4A460",r:20,info:"💍 Saturno: famoso pelos seus belos anéis de gelo e poeira! Tem mais de 80 luas."},
+  {n:"Urano",c:"#5F9EA0",r:16,info:"🌀 Urano: gira de lado, como se estivesse deitado! Tem cor azul-esverdeada de metano."},
+  {n:"Netuno",c:"#4169E1",r:15,info:"💨 Netuno: o mais distante do Sol! Tem os ventos mais fortes do Sistema Solar."},
+];
+
+const matchLeft=["Cubo","Esfera","Cilindro","Cone","Pirâmide"];
+const matchRight=["Dado","Bola de futebol","Lata de leite","Casquinha de sorvete","Pirâmide do Egito"];
+const matchAns=[0,1,2,3,4];
+let matchSel={left:null,right:null};
+let matchPairs={};
+
+const silWords=[
+  {word:"chocolate",ans:"cho·co·la·te"},
+  {word:"borboleta",ans:"bor·bo·le·ta"},
+  {word:"escola",ans:"es·co·la"},
+  {word:"amigo",ans:"a·mi·go"},
+  {word:"lâmpada",ans:"lâm·pa·da"},
+];
+
+let score=0,totalQ=0,answeredQ=0;
+const answered={};
+
+// ===================== QUIZ =====================
+function renderQuiz(id,data){
+  const el=document.getElementById('quiz-'+id);
+  if(!el)return;
+  let html='';
+  data.forEach((q,qi)=>{
+    totalQ++;
+    html+=`<div class="question-card" id="qc-${id}-${qi}">
+      <div class="q-text">${qi+1}. ${q.q}</div>
+      <div class="options">${q.opts.map((o,oi)=>`<button class="opt-btn" onclick="answer('${id}',${qi},${oi})" id="opt-${id}-${qi}-${oi}">${o}</button>`).join('')}</div>
+      <div class="feedback" id="fb-${id}-${qi}" style="display:none;"></div>
+    </div>`;
+  });
+  el.innerHTML=html;
+}
+
+function answer(subj,qi,chosen){
+  const key=subj+'-'+qi;
+  if(answered[key])return;
+  answered[key]=true;
+  answeredQ++;
+  const q=quizData[subj][qi];
+  if(chosen===q.ans){score+=10;document.getElementById('scoreVal').textContent=score;}
+  q.opts.forEach((_,oi)=>{
+    const btn=document.getElementById(`opt-${subj}-${qi}-${oi}`);
+    btn.disabled=true;
+    if(oi===q.ans)btn.classList.add('correct');
+    else if(oi===chosen&&chosen!==q.ans)btn.classList.add('wrong');
+  });
+  const fb=document.getElementById(`fb-${subj}-${qi}`);
+  fb.style.display='block';
+  fb.className='feedback '+(chosen===q.ans?'ok':'nok');
+  fb.textContent=(chosen===q.ans?'✅ Correto! ':'❌ Errado. ')+q.exp;
+  updateProgress();
+}
+
+function updateProgress(){
+  const pct=totalQ>0?(answeredQ/totalQ*100):0;
+  document.getElementById('progressBar').style.width=pct+'%';
+  document.getElementById('progressLabel').textContent=`${answeredQ} de ${totalQ} questões respondidas`;
+}
+
+// ===================== PLANETS =====================
+function renderPlanets(){
+  const row=document.getElementById('planetRow');
+  if(!row)return;
+  row.innerHTML=planets.map((p,i)=>{
+    const sz=Math.max(p.r*2+14,40);
+    return `<div class="planet-item" onclick="showPlanetInfo(${i})">
+      <svg width="${sz}" height="${sz}" viewBox="0 0 ${sz} ${sz}">
+        <defs><radialGradient id="pg${i}" cx="35%" cy="35%"><stop offset="0%" stop-color="white" stop-opacity="0.45"/><stop offset="100%" stop-color="${p.c}"/></radialGradient></defs>
+        ${p.n==='Saturno'?`<ellipse cx="${sz/2}" cy="${sz/2+2}" rx="${sz/2-1}" ry="6" fill="none" stroke="${p.c}" stroke-width="3.5" opacity="0.55"/>`:''}
+        <circle cx="${sz/2}" cy="${sz/2}" r="${p.r}" fill="url(#pg${i})"/>
+      </svg>
+      <div class="planet-name" style="color:${p.c};font-size:0.7rem;">${p.n}</div>
+    </div>`;
+  }).join('');
+}
+
+function showPlanetInfo(i){
+  document.getElementById('planetInfo').textContent=planets[i].info;
+}
+
+// ===================== GEO SHAPES =====================
+function renderShapes(){
+  const el=document.getElementById('geoShapes');
+  if(!el)return;
+  const shapes=[
+    {n:"Cubo",c:"#3498DB",s:`<svg width="70" height="70" viewBox="0 0 70 70"><polygon points="10,28 35,13 60,28 60,53 35,68 10,53" fill="#AED6F1" stroke="#3498DB" stroke-width="2"/><polygon points="10,28 35,43 60,28" fill="#5DADE2" stroke="#3498DB" stroke-width="1.5"/><line x1="35" y1="43" x2="35" y2="68" stroke="#3498DB" stroke-width="1.5"/></svg>`},
+    {n:"Bloco Retangular",c:"#2176AE",s:`<svg width="80" height="70" viewBox="0 0 80 70"><polygon points="5,32 40,15 75,32 75,55 40,72 5,55" fill="#D6EAF8" stroke="#2176AE" stroke-width="2" transform="scale(0.95,0.85) translate(2,5)"/><polygon points="5,32 40,47 75,32" fill="#A9CCE3" stroke="#2176AE" stroke-width="1.5" transform="scale(0.95,0.85) translate(2,5)"/><line x1="38" y1="43" x2="38" y2="64" stroke="#2176AE" stroke-width="1.5"/></svg>`},
+    {n:"Pirâmide",c:"#9B59B6",s:`<svg width="70" height="70" viewBox="0 0 70 70"><polygon points="35,8 10,58 60,58" fill="#D7BDE2" stroke="#9B59B6" stroke-width="2"/><polygon points="10,58 60,58 52,68 18,68" fill="#9B59B6" opacity="0.5" stroke="#7D3C98" stroke-width="1"/><line x1="35" y1="8" x2="18" y2="68" stroke="#9B59B6" stroke-width="1" stroke-dasharray="3,2" opacity="0.6"/></svg>`},
+    {n:"Cilindro",c:"#27AE60",s:`<svg width="70" height="70" viewBox="0 0 70 70"><ellipse cx="35" cy="18" rx="24" ry="9" fill="#A9DFBF" stroke="#27AE60" stroke-width="2"/><rect x="11" y="18" width="48" height="36" fill="#58D68D"/><ellipse cx="35" cy="54" rx="24" ry="9" fill="#27AE60" stroke="#27AE60" stroke-width="2"/></svg>`},
+    {n:"Cone",c:"#F39C12",s:`<svg width="70" height="70" viewBox="0 0 70 70"><ellipse cx="35" cy="56" rx="26" ry="9" fill="#FAD7A0" stroke="#F39C12" stroke-width="2"/><polygon points="35,8 9,56 61,56" fill="#F39C12" opacity="0.75"/><line x1="35" y1="8" x2="35" y2="56" stroke="#D68910" stroke-width="1" stroke-dasharray="3,2" opacity="0.6"/></svg>`},
+    {n:"Esfera",c:"#E74C3C",s:`<svg width="70" height="70" viewBox="0 0 70 70"><defs><radialGradient id="sg2" cx="35%" cy="35%"><stop offset="0%" stop-color="#FDECEA"/><stop offset="100%" stop-color="#E74C3C"/></radialGradient></defs><circle cx="35" cy="35" r="28" fill="url(#sg2)"/><ellipse cx="35" cy="35" rx="28" ry="8" fill="none" stroke="#C0392B" stroke-width="1" opacity="0.4"/></svg>`},
+    {n:"Prisma",c:"#E91E8C",s:`<svg width="70" height="70" viewBox="0 0 70 70"><polygon points="10,55 35,15 60,55" fill="#FBCFE8" stroke="#E91E8C" stroke-width="2"/><rect x="10" y="55" width="50" height="10" fill="#E91E8C" opacity="0.45" rx="2"/><line x1="35" y1="15" x2="35" y2="65" stroke="#E91E8C" stroke-width="1" stroke-dasharray="3,2" opacity="0.5"/></svg>`},
+  ];
+  el.innerHTML=shapes.map(s=>`<div class="illus-box"><div>${s.s}</div><div class="illus-label" style="color:${s.c}">${s.n}</div></div>`).join('');
+}
+
+// ===================== MATCH GAME =====================
+function renderMatch(){
+  const el=document.getElementById('matchGame');
+  if(!el)return;
+  const colors=["#3498DB","#E74C3C","#27AE60","#F39C12","#9B59B6"];
+  el.innerHTML=`
+    <div class="match-col" id="matchLeft">
+      ${matchLeft.map((item,i)=>`<div class="match-item" id="ml-${i}" style="border-color:${colors[i]};color:${colors[i]}" onclick="selectMatch('left',${i})">${item}</div>`).join('')}
+    </div>
+    <div class="match-col" id="matchRight">
+      ${matchRight.map((item,i)=>`<div class="match-item" id="mr-${i}" style="border-color:#ccc;color:#555" onclick="selectMatch('right',${i})">${item}</div>`).join('')}
+    </div>`;
+}
+
+function selectMatch(side,idx){
+  if(side==='left'&&Object.values(matchPairs).includes(idx)&&matchPairs[idx]!==undefined){}
+  document.querySelectorAll('.match-item').forEach(e=>e.classList.remove('selected'));
+  matchSel[side]=idx;
+  document.getElementById(side==='left'?`ml-${idx}`:`mr-${idx}`).classList.add('selected');
+  if(matchSel.left!==null&&matchSel.right!==null){
+    matchPairs[matchSel.left]=matchSel.right;
+    matchSel={left:null,right:null};
+    document.querySelectorAll('.match-item').forEach(e=>e.classList.remove('selected'));
+  }
+}
+
+function checkMatch(){
+  let correct=0;
+  Object.keys(matchPairs).forEach(l=>{
+    const r=matchPairs[l];
+    const ok=matchAns[parseInt(l)]===r;
+    document.getElementById(`ml-${l}`).classList.add('matched');
+    document.getElementById(`mr-${r}`).classList.add('matched');
+    if(ok){correct++;document.getElementById(`ml-${l}`).style.background='#D5F5E3';document.getElementById(`mr-${r}`).style.background='#D5F5E3';}
+    else{document.getElementById(`ml-${l}`).style.background='#FADBD8';document.getElementById(`mr-${r}`).style.background='#FADBD8';}
+  });
+  const fb=document.getElementById('matchFeedback');
+  fb.style.display='block';
+  const total=Object.keys(matchPairs).length;
+  fb.className='feedback '+(correct===matchLeft.length?'ok':'nok');
+  fb.textContent=correct===matchLeft.length?`✅ Perfeito! Todas corretas! +20 pontos!`:`${correct} de ${total} pares corretos. Continue tentando!`;
+  if(correct===matchLeft.length){score+=20;document.getElementById('scoreVal').textContent=score;}
+}
+
+// ===================== SYLLABLE EXERCISE =====================
+function renderSilExercise(){
+  const el=document.getElementById('silExercise');
+  if(!el)return;
+  el.innerHTML=silWords.map((w,i)=>`
+    <div style="margin-bottom:12px;">
+      <label style="font-weight:800;font-size:0.88rem;color:#E74C3C;">${w.word}</label>
+      <div class="input-exercise">
+        <input type="text" id="sil-${i}" placeholder="separe com · (ex: pa·la·vra)" oninput="checkSil(${i})">
+      </div>
+      <div id="silfb-${i}" style="font-size:0.78rem;font-weight:700;margin-top:3px;min-height:16px;"></div>
+    </div>`).join('');
+}
+
+function checkSil(i){
+  const val=document.getElementById(`sil-${i}`).value.trim().toLowerCase().replace(/\s/g,'');
+  const fb=document.getElementById(`silfb-${i}`);
+  const ok=silWords[i].ans.replace(/\s/g,'');
+  if(val===ok){fb.textContent='✅ Correto! Muito bem!';fb.style.color='#27AE60';document.getElementById(`sil-${i}`).style.borderColor='#27AE60';}
+  else if(val.length>0){fb.textContent=`Continue... dica: ${silWords[i].word.split('').length} letras, use · para separar as sílabas`;fb.style.color='#E74C3C';document.getElementById(`sil-${i}`).style.borderColor='#E74C3C';}
+  else{fb.textContent='';document.getElementById(`sil-${i}`).style.borderColor='#ddd';}
+}
+
+// ===================== NAVIGATION =====================
+function showSection(id){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  const map={'home':'tab-home','pt':'tab-pt','mat':'tab-mat','cien':'tab-cien','geo':'tab-geo','hist':'tab-hist','arte':'tab-arte'};
+  const btn=document.querySelector('.'+map[id]);
+  if(btn)btn.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+// ===================== INIT =====================
+Object.keys(quizData).forEach(k=>renderQuiz(k,quizData[k]));
+renderPlanets();
+renderShapes();
+renderMatch();
+renderSilExercise();
+updateProgress();
+</script>
+</body>
+</html>
